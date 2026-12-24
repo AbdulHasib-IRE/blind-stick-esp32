@@ -1,0 +1,54 @@
+{
+ "device": {
+  "posts_ok_after_boot": 3,
+  "obstacle_first_beep_ms": 136.6,
+  "sos_pulses": 4,
+  "sos_heard_ms": 58.6,
+  "sos_sent_code_ms": 876.4,
+  "help_pulses": 3,
+  "help_long_ms": 701.0,
+  "help_voice": true,
+  "two_commands_ring_beeps": 8,
+  "two_commands_answer_beeps": 1,
+  "limit_after_settings": 60,
+  "volume_set": 20,
+  "warns_at_50cm": true,
+  "posts_ok": 32,
+  "posts_failed": 0,
+  "buffer_left": 0,
+  "events_raised": 5
+ },
+ "server": {
+  "event_rows": 5,
+  "event_types": [
+   "boot",
+   "obstacle",
+   "sos",
+   "obstacle",
+   "us_lost"
+  ],
+  "unique_uids": 5,
+  "telemetry_rows": 32,
+  "sos_rows": 1,
+  "sos_answered": 1,
+  "sos_has_position": true,
+  "us_lost_rows": 1,
+  "latest_us_ok": false,
+  "latest_fw": "3.1",
+  "settings_version": 2,
+  "settings_obstacle_cm": 60
+ },
+ "checks": {
+  "boot event stored": true,
+  "obstacle warned on the stick and stored": true,
+  "SOS: heard code, stored once with position, delivery code": true,
+  "family answer reached the stick (code and voice) and is recorded": true,
+  "two commands 0.2 s apart both executed": true,
+  "new limit applied on the stick": true,
+  "front sensor failure reported": true,
+  "every successful exchange stored one telemetry row": true,
+  "every event raised is stored once": true
+ },
+ "passed": 9,
+ "n": 9
+}

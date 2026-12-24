@@ -1,0 +1,6270 @@
+{
+ "e1": {
+  "abl_D1": {
+   "n": 38,
+   "passed": 37,
+   "failed": [
+    "C31"
+   ],
+   "rows": [
+    {
+     "id": "C01",
+     "verdict": "PASS",
+     "detail": "ready beep at 590 ms for 108 ms; boot event stored 6.1 s after power-on"
+    },
+    {
+     "id": "C02",
+     "verdict": "PASS",
+     "detail": "fault code 3 x 630 ms; event tof_lost stored; sensor accepted again 8.6 s after it returned"
+    },
+    {
+     "id": "C03",
+     "verdict": "PASS",
+     "detail": "first beep 190 ms after the obstacle appeared; event stored with position 0.00 s later"
+    },
+    {
+     "id": "C04",
+     "verdict": "PASS",
+     "detail": "period 643 ms at 35 cm (rule 635) and 322 ms at 10 cm (rule 310); on time 105 ms"
+    },
+    {
+     "id": "C05",
+     "verdict": "PASS",
+     "detail": "output silent 0 ms after the path cleared and stayed silent"
+    },
+    {
+     "id": "C06",
+     "verdict": "PASS",
+     "detail": "first pulse after 119 ms; pulses 598 ms every 757 ms; drop event stored"
+    },
+    {
+     "id": "C07",
+     "verdict": "PASS",
+     "detail": "first pulse after 119 ms; pulses 598 ms every 757 ms; drop event stored; no ground value sent"
+    },
+    {
+     "id": "C08",
+     "verdict": "PASS",
+     "detail": "first beep after 323 ms; 108 ms on every 180 ms; fire event stored"
+    },
+    {
+     "id": "C09",
+     "verdict": "PASS",
+     "detail": "first beep after 540 ms; two 129 ms beeps 247 ms apart every 1504 ms"
+    },
+    {
+     "id": "C10",
+     "verdict": "PASS",
+     "detail": "reported hazard sequence 2 3 4 3 2 1 0 (2 obstacle, 3 drop, 4 fire, 1 water, 0 none)"
+    },
+    {
+     "id": "C11",
+     "verdict": "PASS",
+     "detail": "62 buzzer edges and 62 motor edges, identical in time"
+    },
+    {
+     "id": "C12",
+     "verdict": "PASS",
+     "detail": "heard code 50 ms after the press; stored on the server after 0.41 s; delivery code (3 short beeps) at 0.88 s"
+    },
+    {
+     "id": "C13",
+     "verdict": "PASS",
+     "detail": "held in memory for 120 s without Wi-Fi; stored 7.9 s after the link returned; server time of the press off by 3.1 s; delivery code then sounded"
+    },
+    {
+     "id": "C14",
+     "verdict": "PASS",
+     "detail": "answer code (2 short, 1 long) 1.39 s after the family pressed the button; voice track 81 played"
+    },
+    {
+     "id": "C15",
+     "verdict": "PASS",
+     "detail": "8 beeps of 433 ms every 649 ms, starting 0.22 s after the request"
+    },
+    {
+     "id": "C16",
+     "verdict": "PASS",
+     "detail": "no repeat in the next 30 s; the stick reported command 1798146010 as done and the server cleared it"
+    },
+    {
+     "id": "C17a",
+     "verdict": "PASS",
+     "detail": "limit 40 to 60 cm applied 0.6 s after saving; an object at 50 cm then warned; volume set to 20; stored in flash"
+    },
+    {
+     "id": "C17b",
+     "verdict": "PASS",
+     "detail": "after a restart without any network the limit is 60 cm and an object at 50 cm warns"
+    },
+    {
+     "id": "C18",
+     "verdict": "PASS",
+     "detail": "tracks 1 4 14 75 for local time 03:00 (expected 1 4 14 75); spacing 716, 814 ms"
+    },
+    {
+     "id": "C19",
+     "verdict": "PASS",
+     "detail": "without the player the time button gives 2 beeps of 324 ms; the server sees voice_ok false"
+    },
+    {
+     "id": "C20",
+     "verdict": "PASS",
+     "detail": "a 20 ms contact gave 0 events, a 60 ms press gave 1"
+    },
+    {
+     "id": "C21",
+     "verdict": "PASS",
+     "detail": "30 obstacle episodes in 60 s gave 6 stored events (at most one per 10 s per kind)"
+    },
+    {
+     "id": "C22",
+     "verdict": "PASS",
+     "detail": "45 events raised without Wi-Fi; buffer held 24, the SOS among them; after reconnection the SOS and 23 other events were stored; queue refusals 0"
+    },
+    {
+     "id": "C23",
+     "verdict": "PASS",
+     "detail": "fault code 66 ms after the bus failed; event stored; sensor back in service 5.5 s after the bus recovered"
+    },
+    {
+     "id": "C24",
+     "verdict": "PASS",
+     "detail": "no fix: event and telemetry carry no position; with a fix the age is under 2 s; 40 s after the module went silent the age sent is 37 s"
+    },
+    {
+     "id": "C25",
+     "verdict": "PASS",
+     "detail": "server refused 10 posts; the boot event stayed in the buffer; retry interval settled at 15.0 s"
+    },
+    {
+     "id": "C26a",
+     "verdict": "PASS",
+     "detail": "81 files on the card: spoken warnings played as tracks 77 78 79 80 "
+    },
+    {
+     "id": "C26b",
+     "verdict": "PASS",
+     "detail": "76 files on the card: no spoken warning, beeps unchanged"
+    },
+    {
+     "id": "C27",
+     "verdict": "PASS",
+     "detail": "reply lost after the server had stored the SOS; the stick sent it again; the server holds 1 SOS row; one delivery code"
+    },
+    {
+     "id": "C28",
+     "verdict": "PASS",
+     "detail": "32-bit millisecond counter wrapped during an obstacle warning: longest beep period 463 ms (rule 440); an SOS after the wrap was stored with a time error of 0.3 s"
+    },
+    {
+     "id": "C29",
+     "verdict": "PASS",
+     "detail": "no clock module and no network: 'time unknown' code; after the network time arrived the time was spoken (4 tracks)"
+    },
+    {
+     "id": "C30",
+     "verdict": "PASS",
+     "detail": "clock module had lost power: flagged at start, set from network time, reported as valid"
+    },
+    {
+     "id": "C31",
+     "verdict": "FAIL",
+     "detail": "fire started 300 ms into the 'find the stick' code: fire rhythm audible after 4743 ms"
+    },
+    {
+     "id": "C32",
+     "verdict": "PASS",
+     "detail": "network time blocked, clock module valid: 14 posts attempted; SOS stored"
+    },
+    {
+     "id": "C33",
+     "verdict": "PASS",
+     "detail": "switched on with the tip in water: water reported yes while wet, no after drying, yes when wet again"
+    },
+    {
+     "id": "C34",
+     "verdict": "PASS",
+     "detail": "family answered the SOS and asked the stick to beep 1 s later: answer code sounded, find-the-stick code sounded"
+    },
+    {
+     "id": "C35",
+     "verdict": "PASS",
+     "detail": "ultrasonic module disconnected: fault code sounded; server received the event"
+    },
+    {
+     "id": "C36",
+     "verdict": "PASS",
+     "detail": "restart 90 s later with Wi-Fi: SOS stored (server time of the press off by 3.1 s)"
+    }
+   ]
+  },
+  "abl_D2": {
+   "n": 38,
+   "passed": 37,
+   "failed": [
+    "C32"
+   ],
+   "rows": [
+    {
+     "id": "C01",
+     "verdict": "PASS",
+     "detail": "ready beep at 590 ms for 108 ms; boot event stored 7.4 s after power-on"
+    },
+    {
+     "id": "C02",
+     "verdict": "PASS",
+     "detail": "fault code 3 x 630 ms; event tof_lost stored; sensor accepted again 8.6 s after it returned"
+    },
+    {
+     "id": "C03",
+     "verdict": "PASS",
+     "detail": "first beep 190 ms after the obstacle appeared; event stored with position 0.00 s later"
+    },
+    {
+     "id": "C04",
+     "verdict": "PASS",
+     "detail": "period 643 ms at 35 cm (rule 635) and 322 ms at 10 cm (rule 310); on time 105 ms"
+    },
+    {
+     "id": "C05",
+     "verdict": "PASS",
+     "detail": "output silent 0 ms after the path cleared and stayed silent"
+    },
+    {
+     "id": "C06",
+     "verdict": "PASS",
+     "detail": "first pulse after 119 ms; pulses 598 ms every 757 ms; drop event stored"
+    },
+    {
+     "id": "C07",
+     "verdict": "PASS",
+     "detail": "first pulse after 119 ms; pulses 598 ms every 757 ms; drop event stored; no ground value sent"
+    },
+    {
+     "id": "C08",
+     "verdict": "PASS",
+     "detail": "first beep after 323 ms; 108 ms on every 180 ms; fire event stored"
+    },
+    {
+     "id": "C09",
+     "verdict": "PASS",
+     "detail": "first beep after 540 ms; two 129 ms beeps 247 ms apart every 1504 ms"
+    },
+    {
+     "id": "C10",
+     "verdict": "PASS",
+     "detail": "reported hazard sequence 2 3 4 3 2 1 0 (2 obstacle, 3 drop, 4 fire, 1 water, 0 none)"
+    },
+    {
+     "id": "C11",
+     "verdict": "PASS",
+     "detail": "62 buzzer edges and 62 motor edges, identical in time"
+    },
+    {
+     "id": "C12",
+     "verdict": "PASS",
+     "detail": "heard code 50 ms after the press; stored on the server after 0.18 s; delivery code (3 short beeps) at 0.88 s"
+    },
+    {
+     "id": "C13",
+     "verdict": "PASS",
+     "detail": "held in memory for 120 s without Wi-Fi; stored 3.9 s after the link returned; server time of the press off by 2.1 s; delivery code then sounded"
+    },
+    {
+     "id": "C14",
+     "verdict": "PASS",
+     "detail": "answer code (2 short, 1 long) 1.44 s after the family pressed the button; voice track 81 played"
+    },
+    {
+     "id": "C15",
+     "verdict": "PASS",
+     "detail": "8 beeps of 433 ms every 649 ms, starting 1.44 s after the request"
+    },
+    {
+     "id": "C16",
+     "verdict": "PASS",
+     "detail": "no repeat in the next 30 s; the stick reported command 1798146010 as done and the server cleared it"
+    },
+    {
+     "id": "C17a",
+     "verdict": "PASS",
+     "detail": "limit 40 to 60 cm applied 1.9 s after saving; an object at 50 cm then warned; volume set to 20; stored in flash"
+    },
+    {
+     "id": "C17b",
+     "verdict": "PASS",
+     "detail": "after a restart without any network the limit is 60 cm and an object at 50 cm warns"
+    },
+    {
+     "id": "C18",
+     "verdict": "PASS",
+     "detail": "tracks 1 4 14 75 for local time 03:00 (expected 1 4 14 75); spacing 716, 814 ms"
+    },
+    {
+     "id": "C19",
+     "verdict": "PASS",
+     "detail": "without the player the time button gives 2 beeps of 324 ms; the server sees voice_ok false"
+    },
+    {
+     "id": "C20",
+     "verdict": "PASS",
+     "detail": "a 20 ms contact gave 0 events, a 60 ms press gave 1"
+    },
+    {
+     "id": "C21",
+     "verdict": "PASS",
+     "detail": "30 obstacle episodes in 60 s gave 6 stored events (at most one per 10 s per kind)"
+    },
+    {
+     "id": "C22",
+     "verdict": "PASS",
+     "detail": "45 events raised without Wi-Fi; buffer held 24, the SOS among them; after reconnection the SOS and 23 other events were stored; queue refusals 0"
+    },
+    {
+     "id": "C23",
+     "verdict": "PASS",
+     "detail": "fault code 66 ms after the bus failed; event stored; sensor back in service 5.5 s after the bus recovered"
+    },
+    {
+     "id": "C24",
+     "verdict": "PASS",
+     "detail": "no fix: event and telemetry carry no position; with a fix the age is under 2 s; 40 s after the module went silent the age sent is 37 s"
+    },
+    {
+     "id": "C25",
+     "verdict": "PASS",
+     "detail": "server refused 10 posts; the boot event stayed in the buffer; retry interval settled at 15.0 s"
+    },
+    {
+     "id": "C26a",
+     "verdict": "PASS",
+     "detail": "81 files on the card: spoken warnings played as tracks 77 78 79 80 "
+    },
+    {
+     "id": "C26b",
+     "verdict": "PASS",
+     "detail": "76 files on the card: no spoken warning, beeps unchanged"
+    },
+    {
+     "id": "C27",
+     "verdict": "PASS",
+     "detail": "reply lost after the server had stored the SOS; the stick sent it again; the server holds 1 SOS row; one delivery code"
+    },
+    {
+     "id": "C28",
+     "verdict": "PASS",
+     "detail": "32-bit millisecond counter wrapped during an obstacle warning: longest beep period 463 ms (rule 440); an SOS after the wrap was stored with a time error of 0.3 s"
+    },
+    {
+     "id": "C29",
+     "verdict": "PASS",
+     "detail": "no clock module and no network: 'time unknown' code; after the network time arrived the time was spoken (4 tracks)"
+    },
+    {
+     "id": "C30",
+     "verdict": "PASS",
+     "detail": "clock module had lost power: flagged at start, set from network time, reported as valid"
+    },
+    {
+     "id": "C31",
+     "verdict": "PASS",
+     "detail": "fire started 300 ms into the 'find the stick' code: fire rhythm audible after 314 ms"
+    },
+    {
+     "id": "C32",
+     "verdict": "FAIL",
+     "detail": "network time blocked, clock module valid: 0 posts attempted; SOS not delivered in 30 s"
+    },
+    {
+     "id": "C33",
+     "verdict": "PASS",
+     "detail": "switched on with the tip in water: water reported yes while wet, no after drying, yes when wet again"
+    },
+    {
+     "id": "C34",
+     "verdict": "PASS",
+     "detail": "family answered the SOS and asked the stick to beep 1 s later: answer code sounded, find-the-stick code sounded"
+    },
+    {
+     "id": "C35",
+     "verdict": "PASS",
+     "detail": "ultrasonic module disconnected: fault code sounded; server received the event"
+    },
+    {
+     "id": "C36",
+     "verdict": "PASS",
+     "detail": "restart 90 s later with Wi-Fi: SOS stored (server time of the press off by 2.4 s)"
+    }
+   ]
+  },
+  "abl_D3": {
+   "n": 38,
+   "passed": 37,
+   "failed": [
+    "C33"
+   ],
+   "rows": [
+    {
+     "id": "C01",
+     "verdict": "PASS",
+     "detail": "ready beep at 590 ms for 108 ms; boot event stored 6.1 s after power-on"
+    },
+    {
+     "id": "C02",
+     "verdict": "PASS",
+     "detail": "fault code 3 x 630 ms; event tof_lost stored; sensor accepted again 8.6 s after it returned"
+    },
+    {
+     "id": "C03",
+     "verdict": "PASS",
+     "detail": "first beep 190 ms after the obstacle appeared; event stored with position 0.00 s later"
+    },
+    {
+     "id": "C04",
+     "verdict": "PASS",
+     "detail": "period 643 ms at 35 cm (rule 635) and 322 ms at 10 cm (rule 310); on time 105 ms"
+    },
+    {
+     "id": "C05",
+     "verdict": "PASS",
+     "detail": "output silent 0 ms after the path cleared and stayed silent"
+    },
+    {
+     "id": "C06",
+     "verdict": "PASS",
+     "detail": "first pulse after 119 ms; pulses 598 ms every 757 ms; drop event stored"
+    },
+    {
+     "id": "C07",
+     "verdict": "PASS",
+     "detail": "first pulse after 119 ms; pulses 598 ms every 757 ms; drop event stored; no ground value sent"
+    },
+    {
+     "id": "C08",
+     "verdict": "PASS",
+     "detail": "first beep after 323 ms; 108 ms on every 180 ms; fire event stored"
+    },
+    {
+     "id": "C09",
+     "verdict": "PASS",
+     "detail": "first beep after 540 ms; two 129 ms beeps 247 ms apart every 1504 ms"
+    },
+    {
+     "id": "C10",
+     "verdict": "PASS",
+     "detail": "reported hazard sequence 2 3 4 3 2 1 0 (2 obstacle, 3 drop, 4 fire, 1 water, 0 none)"
+    },
+    {
+     "id": "C11",
+     "verdict": "PASS",
+     "detail": "62 buzzer edges and 62 motor edges, identical in time"
+    },
+    {
+     "id": "C12",
+     "verdict": "PASS",
+     "detail": "heard code 50 ms after the press; stored on the server after 0.41 s; delivery code (3 short beeps) at 0.88 s"
+    },
+    {
+     "id": "C13",
+     "verdict": "PASS",
+     "detail": "held in memory for 120 s without Wi-Fi; stored 7.9 s after the link returned; server time of the press off by 3.1 s; delivery code then sounded"
+    },
+    {
+     "id": "C14",
+     "verdict": "PASS",
+     "detail": "answer code (2 short, 1 long) 1.39 s after the family pressed the button; voice track 81 played"
+    },
+    {
+     "id": "C15",
+     "verdict": "PASS",
+     "detail": "8 beeps of 433 ms every 649 ms, starting 0.22 s after the request"
+    },
+    {
+     "id": "C16",
+     "verdict": "PASS",
+     "detail": "no repeat in the next 30 s; the stick reported command 1798146010 as done and the server cleared it"
+    },
+    {
+     "id": "C17a",
+     "verdict": "PASS",
+     "detail": "limit 40 to 60 cm applied 0.6 s after saving; an object at 50 cm then warned; volume set to 20; stored in flash"
+    },
+    {
+     "id": "C17b",
+     "verdict": "PASS",
+     "detail": "after a restart without any network the limit is 60 cm and an object at 50 cm warns"
+    },
+    {
+     "id": "C18",
+     "verdict": "PASS",
+     "detail": "tracks 1 4 14 75 for local time 03:00 (expected 1 4 14 75); spacing 716, 814 ms"
+    },
+    {
+     "id": "C19",
+     "verdict": "PASS",
+     "detail": "without the player the time button gives 2 beeps of 324 ms; the server sees voice_ok false"
+    },
+    {
+     "id": "C20",
+     "verdict": "PASS",
+     "detail": "a 20 ms contact gave 0 events, a 60 ms press gave 1"
+    },
+    {
+     "id": "C21",
+     "verdict": "PASS",
+     "detail": "30 obstacle episodes in 60 s gave 6 stored events (at most one per 10 s per kind)"
+    },
+    {
+     "id": "C22",
+     "verdict": "PASS",
+     "detail": "45 events raised without Wi-Fi; buffer held 24, the SOS among them; after reconnection the SOS and 23 other events were stored; queue refusals 0"
+    },
+    {
+     "id": "C23",
+     "verdict": "PASS",
+     "detail": "fault code 66 ms after the bus failed; event stored; sensor back in service 5.5 s after the bus recovered"
+    },
+    {
+     "id": "C24",
+     "verdict": "PASS",
+     "detail": "no fix: event and telemetry carry no position; with a fix the age is under 2 s; 40 s after the module went silent the age sent is 37 s"
+    },
+    {
+     "id": "C25",
+     "verdict": "PASS",
+     "detail": "server refused 10 posts; the boot event stayed in the buffer; retry interval settled at 15.0 s"
+    },
+    {
+     "id": "C26a",
+     "verdict": "PASS",
+     "detail": "81 files on the card: spoken warnings played as tracks 77 78 79 80 "
+    },
+    {
+     "id": "C26b",
+     "verdict": "PASS",
+     "detail": "76 files on the card: no spoken warning, beeps unchanged"
+    },
+    {
+     "id": "C27",
+     "verdict": "PASS",
+     "detail": "reply lost after the server had stored the SOS; the stick sent it again; the server holds 1 SOS row; one delivery code"
+    },
+    {
+     "id": "C28",
+     "verdict": "PASS",
+     "detail": "32-bit millisecond counter wrapped during an obstacle warning: longest beep period 463 ms (rule 440); an SOS after the wrap was stored with a time error of 0.3 s"
+    },
+    {
+     "id": "C29",
+     "verdict": "PASS",
+     "detail": "no clock module and no network: 'time unknown' code; after the network time arrived the time was spoken (4 tracks)"
+    },
+    {
+     "id": "C30",
+     "verdict": "PASS",
+     "detail": "clock module had lost power: flagged at start, set from network time, reported as valid"
+    },
+    {
+     "id": "C31",
+     "verdict": "PASS",
+     "detail": "fire started 300 ms into the 'find the stick' code: fire rhythm audible after 236 ms"
+    },
+    {
+     "id": "C32",
+     "verdict": "PASS",
+     "detail": "network time blocked, clock module valid: 14 posts attempted; SOS stored"
+    },
+    {
+     "id": "C33",
+     "verdict": "FAIL",
+     "detail": "switched on with the tip in water: water reported no while wet, yes after drying, no when wet again"
+    },
+    {
+     "id": "C34",
+     "verdict": "PASS",
+     "detail": "family answered the SOS and asked the stick to beep 1 s later: answer code sounded, find-the-stick code sounded"
+    },
+    {
+     "id": "C35",
+     "verdict": "PASS",
+     "detail": "ultrasonic module disconnected: fault code sounded; server received the event"
+    },
+    {
+     "id": "C36",
+     "verdict": "PASS",
+     "detail": "restart 90 s later with Wi-Fi: SOS stored (server time of the press off by 3.1 s)"
+    }
+   ]
+  },
+  "abl_D4": {
+   "n": 38,
+   "passed": 37,
+   "failed": [
+    "C34"
+   ],
+   "rows": [
+    {
+     "id": "C01",
+     "verdict": "PASS",
+     "detail": "ready beep at 590 ms for 108 ms; boot event stored 6.1 s after power-on"
+    },
+    {
+     "id": "C02",
+     "verdict": "PASS",
+     "detail": "fault code 3 x 630 ms; event tof_lost stored; sensor accepted again 8.6 s after it returned"
+    },
+    {
+     "id": "C03",
+     "verdict": "PASS",
+     "detail": "first beep 190 ms after the obstacle appeared; event stored with position 0.00 s later"
+    },
+    {
+     "id": "C04",
+     "verdict": "PASS",
+     "detail": "period 643 ms at 35 cm (rule 635) and 322 ms at 10 cm (rule 310); on time 105 ms"
+    },
+    {
+     "id": "C05",
+     "verdict": "PASS",
+     "detail": "output silent 0 ms after the path cleared and stayed silent"
+    },
+    {
+     "id": "C06",
+     "verdict": "PASS",
+     "detail": "first pulse after 119 ms; pulses 598 ms every 757 ms; drop event stored"
+    },
+    {
+     "id": "C07",
+     "verdict": "PASS",
+     "detail": "first pulse after 119 ms; pulses 598 ms every 757 ms; drop event stored; no ground value sent"
+    },
+    {
+     "id": "C08",
+     "verdict": "PASS",
+     "detail": "first beep after 323 ms; 108 ms on every 180 ms; fire event stored"
+    },
+    {
+     "id": "C09",
+     "verdict": "PASS",
+     "detail": "first beep after 540 ms; two 129 ms beeps 247 ms apart every 1504 ms"
+    },
+    {
+     "id": "C10",
+     "verdict": "PASS",
+     "detail": "reported hazard sequence 2 3 4 3 2 1 0 (2 obstacle, 3 drop, 4 fire, 1 water, 0 none)"
+    },
+    {
+     "id": "C11",
+     "verdict": "PASS",
+     "detail": "62 buzzer edges and 62 motor edges, identical in time"
+    },
+    {
+     "id": "C12",
+     "verdict": "PASS",
+     "detail": "heard code 50 ms after the press; stored on the server after 0.41 s; delivery code (3 short beeps) at 0.88 s"
+    },
+    {
+     "id": "C13",
+     "verdict": "PASS",
+     "detail": "held in memory for 120 s without Wi-Fi; stored 7.9 s after the link returned; server time of the press off by 3.1 s; delivery code then sounded"
+    },
+    {
+     "id": "C14",
+     "verdict": "PASS",
+     "detail": "answer code (2 short, 1 long) 1.39 s after the family pressed the button; voice track 81 played"
+    },
+    {
+     "id": "C15",
+     "verdict": "PASS",
+     "detail": "8 beeps of 433 ms every 649 ms, starting 0.22 s after the request"
+    },
+    {
+     "id": "C16",
+     "verdict": "PASS",
+     "detail": "no repeat in the next 30 s; the stick reported command 1798146010 as done and the server cleared it"
+    },
+    {
+     "id": "C17a",
+     "verdict": "PASS",
+     "detail": "limit 40 to 60 cm applied 0.6 s after saving; an object at 50 cm then warned; volume set to 20; stored in flash"
+    },
+    {
+     "id": "C17b",
+     "verdict": "PASS",
+     "detail": "after a restart without any network the limit is 60 cm and an object at 50 cm warns"
+    },
+    {
+     "id": "C18",
+     "verdict": "PASS",
+     "detail": "tracks 1 4 14 75 for local time 03:00 (expected 1 4 14 75); spacing 716, 814 ms"
+    },
+    {
+     "id": "C19",
+     "verdict": "PASS",
+     "detail": "without the player the time button gives 2 beeps of 324 ms; the server sees voice_ok false"
+    },
+    {
+     "id": "C20",
+     "verdict": "PASS",
+     "detail": "a 20 ms contact gave 0 events, a 60 ms press gave 1"
+    },
+    {
+     "id": "C21",
+     "verdict": "PASS",
+     "detail": "30 obstacle episodes in 60 s gave 6 stored events (at most one per 10 s per kind)"
+    },
+    {
+     "id": "C22",
+     "verdict": "PASS",
+     "detail": "45 events raised without Wi-Fi; buffer held 24, the SOS among them; after reconnection the SOS and 23 other events were stored; queue refusals 0"
+    },
+    {
+     "id": "C23",
+     "verdict": "PASS",
+     "detail": "fault code 66 ms after the bus failed; event stored; sensor back in service 5.5 s after the bus recovered"
+    },
+    {
+     "id": "C24",
+     "verdict": "PASS",
+     "detail": "no fix: event and telemetry carry no position; with a fix the age is under 2 s; 40 s after the module went silent the age sent is 37 s"
+    },
+    {
+     "id": "C25",
+     "verdict": "PASS",
+     "detail": "server refused 10 posts; the boot event stayed in the buffer; retry interval settled at 15.0 s"
+    },
+    {
+     "id": "C26a",
+     "verdict": "PASS",
+     "detail": "81 files on the card: spoken warnings played as tracks 77 78 79 80 "
+    },
+    {
+     "id": "C26b",
+     "verdict": "PASS",
+     "detail": "76 files on the card: no spoken warning, beeps unchanged"
+    },
+    {
+     "id": "C27",
+     "verdict": "PASS",
+     "detail": "reply lost after the server had stored the SOS; the stick sent it again; the server holds 1 SOS row; one delivery code"
+    },
+    {
+     "id": "C28",
+     "verdict": "PASS",
+     "detail": "32-bit millisecond counter wrapped during an obstacle warning: longest beep period 463 ms (rule 440); an SOS after the wrap was stored with a time error of 0.3 s"
+    },
+    {
+     "id": "C29",
+     "verdict": "PASS",
+     "detail": "no clock module and no network: 'time unknown' code; after the network time arrived the time was spoken (4 tracks)"
+    },
+    {
+     "id": "C30",
+     "verdict": "PASS",
+     "detail": "clock module had lost power: flagged at start, set from network time, reported as valid"
+    },
+    {
+     "id": "C31",
+     "verdict": "PASS",
+     "detail": "fire started 300 ms into the 'find the stick' code: fire rhythm audible after 236 ms"
+    },
+    {
+     "id": "C32",
+     "verdict": "PASS",
+     "detail": "network time blocked, clock module valid: 14 posts attempted; SOS stored"
+    },
+    {
+     "id": "C33",
+     "verdict": "PASS",
+     "detail": "switched on with the tip in water: water reported yes while wet, no after drying, yes when wet again"
+    },
+    {
+     "id": "C34",
+     "verdict": "FAIL",
+     "detail": "family answered the SOS and asked the stick to beep 1 s later: answer code never sounded, find-the-stick code sounded"
+    },
+    {
+     "id": "C35",
+     "verdict": "PASS",
+     "detail": "ultrasonic module disconnected: fault code sounded; server received the event"
+    },
+    {
+     "id": "C36",
+     "verdict": "PASS",
+     "detail": "restart 90 s later with Wi-Fi: SOS stored (server time of the press off by 3.1 s)"
+    }
+   ]
+  },
+  "abl_D5": {
+   "n": 38,
+   "passed": 37,
+   "failed": [
+    "C35"
+   ],
+   "rows": [
+    {
+     "id": "C01",
+     "verdict": "PASS",
+     "detail": "ready beep at 590 ms for 108 ms; boot event stored 6.1 s after power-on"
+    },
+    {
+     "id": "C02",
+     "verdict": "PASS",
+     "detail": "fault code 3 x 630 ms; event tof_lost stored; sensor accepted again 8.6 s after it returned"
+    },
+    {
+     "id": "C03",
+     "verdict": "PASS",
+     "detail": "first beep 190 ms after the obstacle appeared; event stored with position 0.00 s later"
+    },
+    {
+     "id": "C04",
+     "verdict": "PASS",
+     "detail": "period 643 ms at 35 cm (rule 635) and 322 ms at 10 cm (rule 310); on time 105 ms"
+    },
+    {
+     "id": "C05",
+     "verdict": "PASS",
+     "detail": "output silent 0 ms after the path cleared and stayed silent"
+    },
+    {
+     "id": "C06",
+     "verdict": "PASS",
+     "detail": "first pulse after 119 ms; pulses 598 ms every 757 ms; drop event stored"
+    },
+    {
+     "id": "C07",
+     "verdict": "PASS",
+     "detail": "first pulse after 119 ms; pulses 598 ms every 757 ms; drop event stored; no ground value sent"
+    },
+    {
+     "id": "C08",
+     "verdict": "PASS",
+     "detail": "first beep after 323 ms; 108 ms on every 180 ms; fire event stored"
+    },
+    {
+     "id": "C09",
+     "verdict": "PASS",
+     "detail": "first beep after 540 ms; two 129 ms beeps 247 ms apart every 1504 ms"
+    },
+    {
+     "id": "C10",
+     "verdict": "PASS",
+     "detail": "reported hazard sequence 2 3 4 3 2 1 0 (2 obstacle, 3 drop, 4 fire, 1 water, 0 none)"
+    },
+    {
+     "id": "C11",
+     "verdict": "PASS",
+     "detail": "62 buzzer edges and 62 motor edges, identical in time"
+    },
+    {
+     "id": "C12",
+     "verdict": "PASS",
+     "detail": "heard code 50 ms after the press; stored on the server after 0.41 s; delivery code (3 short beeps) at 0.88 s"
+    },
+    {
+     "id": "C13",
+     "verdict": "PASS",
+     "detail": "held in memory for 120 s without Wi-Fi; stored 7.9 s after the link returned; server time of the press off by 3.1 s; delivery code then sounded"
+    },
+    {
+     "id": "C14",
+     "verdict": "PASS",
+     "detail": "answer code (2 short, 1 long) 1.39 s after the family pressed the button; voice track 81 played"
+    },
+    {
+     "id": "C15",
+     "verdict": "PASS",
+     "detail": "8 beeps of 433 ms every 649 ms, starting 0.22 s after the request"
+    },
+    {
+     "id": "C16",
+     "verdict": "PASS",
+     "detail": "no repeat in the next 30 s; the stick reported command 1798146010 as done and the server cleared it"
+    },
+    {
+     "id": "C17a",
+     "verdict": "PASS",
+     "detail": "limit 40 to 60 cm applied 0.6 s after saving; an object at 50 cm then warned; volume set to 20; stored in flash"
+    },
+    {
+     "id": "C17b",
+     "verdict": "PASS",
+     "detail": "after a restart without any network the limit is 60 cm and an object at 50 cm warns"
+    },
+    {
+     "id": "C18",
+     "verdict": "PASS",
+     "detail": "tracks 1 4 14 75 for local time 03:00 (expected 1 4 14 75); spacing 716, 814 ms"
+    },
+    {
+     "id": "C19",
+     "verdict": "PASS",
+     "detail": "without the player the time button gives 2 beeps of 324 ms; the server sees voice_ok false"
+    },
+    {
+     "id": "C20",
+     "verdict": "PASS",
+     "detail": "a 20 ms contact gave 0 events, a 60 ms press gave 1"
+    },
+    {
+     "id": "C21",
+     "verdict": "PASS",
+     "detail": "30 obstacle episodes in 60 s gave 6 stored events (at most one per 10 s per kind)"
+    },
+    {
+     "id": "C22",
+     "verdict": "PASS",
+     "detail": "45 events raised without Wi-Fi; buffer held 24, the SOS among them; after reconnection the SOS and 23 other events were stored; queue refusals 0"
+    },
+    {
+     "id": "C23",
+     "verdict": "PASS",
+     "detail": "fault code 66 ms after the bus failed; event stored; sensor back in service 5.5 s after the bus recovered"
+    },
+    {
+     "id": "C24",
+     "verdict": "PASS",
+     "detail": "no fix: event and telemetry carry no position; with a fix the age is under 2 s; 40 s after the module went silent the age sent is 37 s"
+    },
+    {
+     "id": "C25",
+     "verdict": "PASS",
+     "detail": "server refused 10 posts; the boot event stayed in the buffer; retry interval settled at 15.0 s"
+    },
+    {
+     "id": "C26a",
+     "verdict": "PASS",
+     "detail": "81 files on the card: spoken warnings played as tracks 77 78 79 80 "
+    },
+    {
+     "id": "C26b",
+     "verdict": "PASS",
+     "detail": "76 files on the card: no spoken warning, beeps unchanged"
+    },
+    {
+     "id": "C27",
+     "verdict": "PASS",
+     "detail": "reply lost after the server had stored the SOS; the stick sent it again; the server holds 1 SOS row; one delivery code"
+    },
+    {
+     "id": "C28",
+     "verdict": "PASS",
+     "detail": "32-bit millisecond counter wrapped during an obstacle warning: longest beep period 463 ms (rule 440); an SOS after the wrap was stored with a time error of 0.3 s"
+    },
+    {
+     "id": "C29",
+     "verdict": "PASS",
+     "detail": "no clock module and no network: 'time unknown' code; after the network time arrived the time was spoken (4 tracks)"
+    },
+    {
+     "id": "C30",
+     "verdict": "PASS",
+     "detail": "clock module had lost power: flagged at start, set from network time, reported as valid"
+    },
+    {
+     "id": "C31",
+     "verdict": "PASS",
+     "detail": "fire started 300 ms into the 'find the stick' code: fire rhythm audible after 236 ms"
+    },
+    {
+     "id": "C32",
+     "verdict": "PASS",
+     "detail": "network time blocked, clock module valid: 14 posts attempted; SOS stored"
+    },
+    {
+     "id": "C33",
+     "verdict": "PASS",
+     "detail": "switched on with the tip in water: water reported yes while wet, no after drying, yes when wet again"
+    },
+    {
+     "id": "C34",
+     "verdict": "PASS",
+     "detail": "family answered the SOS and asked the stick to beep 1 s later: answer code sounded, find-the-stick code sounded"
+    },
+    {
+     "id": "C35",
+     "verdict": "FAIL",
+     "detail": "ultrasonic module disconnected: no signal to the user; server shows 'Clear'"
+    },
+    {
+     "id": "C36",
+     "verdict": "PASS",
+     "detail": "restart 90 s later with Wi-Fi: SOS stored (server time of the press off by 3.1 s)"
+    }
+   ]
+  },
+  "abl_D6": {
+   "n": 38,
+   "passed": 37,
+   "failed": [
+    "C36"
+   ],
+   "rows": [
+    {
+     "id": "C01",
+     "verdict": "PASS",
+     "detail": "ready beep at 590 ms for 108 ms; boot event stored 6.1 s after power-on"
+    },
+    {
+     "id": "C02",
+     "verdict": "PASS",
+     "detail": "fault code 3 x 630 ms; event tof_lost stored; sensor accepted again 8.6 s after it returned"
+    },
+    {
+     "id": "C03",
+     "verdict": "PASS",
+     "detail": "first beep 190 ms after the obstacle appeared; event stored with position 0.00 s later"
+    },
+    {
+     "id": "C04",
+     "verdict": "PASS",
+     "detail": "period 643 ms at 35 cm (rule 635) and 322 ms at 10 cm (rule 310); on time 105 ms"
+    },
+    {
+     "id": "C05",
+     "verdict": "PASS",
+     "detail": "output silent 0 ms after the path cleared and stayed silent"
+    },
+    {
+     "id": "C06",
+     "verdict": "PASS",
+     "detail": "first pulse after 119 ms; pulses 598 ms every 757 ms; drop event stored"
+    },
+    {
+     "id": "C07",
+     "verdict": "PASS",
+     "detail": "first pulse after 119 ms; pulses 598 ms every 757 ms; drop event stored; no ground value sent"
+    },
+    {
+     "id": "C08",
+     "verdict": "PASS",
+     "detail": "first beep after 323 ms; 108 ms on every 180 ms; fire event stored"
+    },
+    {
+     "id": "C09",
+     "verdict": "PASS",
+     "detail": "first beep after 540 ms; two 129 ms beeps 247 ms apart every 1504 ms"
+    },
+    {
+     "id": "C10",
+     "verdict": "PASS",
+     "detail": "reported hazard sequence 2 3 4 3 2 1 0 (2 obstacle, 3 drop, 4 fire, 1 water, 0 none)"
+    },
+    {
+     "id": "C11",
+     "verdict": "PASS",
+     "detail": "62 buzzer edges and 62 motor edges, identical in time"
+    },
+    {
+     "id": "C12",
+     "verdict": "PASS",
+     "detail": "heard code 50 ms after the press; stored on the server after 0.41 s; delivery code (3 short beeps) at 0.88 s"
+    },
+    {
+     "id": "C13",
+     "verdict": "PASS",
+     "detail": "held in memory for 120 s without Wi-Fi; stored 7.9 s after the link returned; server time of the press off by 3.1 s; delivery code then sounded"
+    },
+    {
+     "id": "C14",
+     "verdict": "PASS",
+     "detail": "answer code (2 short, 1 long) 1.39 s after the family pressed the button; voice track 81 played"
+    },
+    {
+     "id": "C15",
+     "verdict": "PASS",
+     "detail": "8 beeps of 433 ms every 649 ms, starting 0.22 s after the request"
+    },
+    {
+     "id": "C16",
+     "verdict": "PASS",
+     "detail": "no repeat in the next 30 s; the stick reported command 1798146010 as done and the server cleared it"
+    },
+    {
+     "id": "C17a",
+     "verdict": "PASS",
+     "detail": "limit 40 to 60 cm applied 0.6 s after saving; an object at 50 cm then warned; volume set to 20; stored in flash"
+    },
+    {
+     "id": "C17b",
+     "verdict": "PASS",
+     "detail": "after a restart without any network the limit is 60 cm and an object at 50 cm warns"
+    },
+    {
+     "id": "C18",
+     "verdict": "PASS",
+     "detail": "tracks 1 4 14 75 for local time 03:00 (expected 1 4 14 75); spacing 716, 814 ms"
+    },
+    {
+     "id": "C19",
+     "verdict": "PASS",
+     "detail": "without the player the time button gives 2 beeps of 324 ms; the server sees voice_ok false"
+    },
+    {
+     "id": "C20",
+     "verdict": "PASS",
+     "detail": "a 20 ms contact gave 0 events, a 60 ms press gave 1"
+    },
+    {
+     "id": "C21",
+     "verdict": "PASS",
+     "detail": "30 obstacle episodes in 60 s gave 6 stored events (at most one per 10 s per kind)"
+    },
+    {
+     "id": "C22",
+     "verdict": "PASS",
+     "detail": "45 events raised without Wi-Fi; buffer held 24, the SOS among them; after reconnection the SOS and 23 other events were stored; queue refusals 0"
+    },
+    {
+     "id": "C23",
+     "verdict": "PASS",
+     "detail": "fault code 66 ms after the bus failed; event stored; sensor back in service 5.5 s after the bus recovered"
+    },
+    {
+     "id": "C24",
+     "verdict": "PASS",
+     "detail": "no fix: event and telemetry carry no position; with a fix the age is under 2 s; 40 s after the module went silent the age sent is 37 s"
+    },
+    {
+     "id": "C25",
+     "verdict": "PASS",
+     "detail": "server refused 10 posts; the boot event stayed in the buffer; retry interval settled at 15.0 s"
+    },
+    {
+     "id": "C26a",
+     "verdict": "PASS",
+     "detail": "81 files on the card: spoken warnings played as tracks 77 78 79 80 "
+    },
+    {
+     "id": "C26b",
+     "verdict": "PASS",
+     "detail": "76 files on the card: no spoken warning, beeps unchanged"
+    },
+    {
+     "id": "C27",
+     "verdict": "PASS",
+     "detail": "reply lost after the server had stored the SOS; the stick sent it again; the server holds 1 SOS row; one delivery code"
+    },
+    {
+     "id": "C28",
+     "verdict": "PASS",
+     "detail": "32-bit millisecond counter wrapped during an obstacle warning: longest beep period 463 ms (rule 440); an SOS after the wrap was stored with a time error of 0.3 s"
+    },
+    {
+     "id": "C29",
+     "verdict": "PASS",
+     "detail": "no clock module and no network: 'time unknown' code; after the network time arrived the time was spoken (4 tracks)"
+    },
+    {
+     "id": "C30",
+     "verdict": "PASS",
+     "detail": "clock module had lost power: flagged at start, set from network time, reported as valid"
+    },
+    {
+     "id": "C31",
+     "verdict": "PASS",
+     "detail": "fire started 300 ms into the 'find the stick' code: fire rhythm audible after 236 ms"
+    },
+    {
+     "id": "C32",
+     "verdict": "PASS",
+     "detail": "network time blocked, clock module valid: 14 posts attempted; SOS stored"
+    },
+    {
+     "id": "C33",
+     "verdict": "PASS",
+     "detail": "switched on with the tip in water: water reported yes while wet, no after drying, yes when wet again"
+    },
+    {
+     "id": "C34",
+     "verdict": "PASS",
+     "detail": "family answered the SOS and asked the stick to beep 1 s later: answer code sounded, find-the-stick code sounded"
+    },
+    {
+     "id": "C35",
+     "verdict": "PASS",
+     "detail": "ultrasonic module disconnected: fault code sounded; server received the event"
+    },
+    {
+     "id": "C36",
+     "verdict": "FAIL",
+     "detail": "restart 90 s later with Wi-Fi: SOS lost (server time of the press off by 0.0 s)"
+    }
+   ]
+  },
+  "design": {
+   "n": 38,
+   "passed": 38,
+   "failed": [],
+   "rows": [
+    {
+     "id": "C01",
+     "verdict": "PASS",
+     "detail": "ready beep at 590 ms for 108 ms; boot event stored 6.1 s after power-on"
+    },
+    {
+     "id": "C02",
+     "verdict": "PASS",
+     "detail": "fault code 3 x 630 ms; event tof_lost stored; sensor accepted again 8.6 s after it returned"
+    },
+    {
+     "id": "C03",
+     "verdict": "PASS",
+     "detail": "first beep 190 ms after the obstacle appeared; event stored with position 0.00 s later"
+    },
+    {
+     "id": "C04",
+     "verdict": "PASS",
+     "detail": "period 643 ms at 35 cm (rule 635) and 322 ms at 10 cm (rule 310); on time 105 ms"
+    },
+    {
+     "id": "C05",
+     "verdict": "PASS",
+     "detail": "output silent 0 ms after the path cleared and stayed silent"
+    },
+    {
+     "id": "C06",
+     "verdict": "PASS",
+     "detail": "first pulse after 119 ms; pulses 598 ms every 757 ms; drop event stored"
+    },
+    {
+     "id": "C07",
+     "verdict": "PASS",
+     "detail": "first pulse after 119 ms; pulses 598 ms every 757 ms; drop event stored; no ground value sent"
+    },
+    {
+     "id": "C08",
+     "verdict": "PASS",
+     "detail": "first beep after 323 ms; 108 ms on every 180 ms; fire event stored"
+    },
+    {
+     "id": "C09",
+     "verdict": "PASS",
+     "detail": "first beep after 540 ms; two 129 ms beeps 247 ms apart every 1504 ms"
+    },
+    {
+     "id": "C10",
+     "verdict": "PASS",
+     "detail": "reported hazard sequence 2 3 4 3 2 1 0 (2 obstacle, 3 drop, 4 fire, 1 water, 0 none)"
+    },
+    {
+     "id": "C11",
+     "verdict": "PASS",
+     "detail": "62 buzzer edges and 62 motor edges, identical in time"
+    },
+    {
+     "id": "C12",
+     "verdict": "PASS",
+     "detail": "heard code 50 ms after the press; stored on the server after 0.41 s; delivery code (3 short beeps) at 0.88 s"
+    },
+    {
+     "id": "C13",
+     "verdict": "PASS",
+     "detail": "held in memory for 120 s without Wi-Fi; stored 7.9 s after the link returned; server time of the press off by 3.1 s; delivery code then sounded"
+    },
+    {
+     "id": "C14",
+     "verdict": "PASS",
+     "detail": "answer code (2 short, 1 long) 1.39 s after the family pressed the button; voice track 81 played"
+    },
+    {
+     "id": "C15",
+     "verdict": "PASS",
+     "detail": "8 beeps of 433 ms every 649 ms, starting 0.22 s after the request"
+    },
+    {
+     "id": "C16",
+     "verdict": "PASS",
+     "detail": "no repeat in the next 30 s; the stick reported command 1798146010 as done and the server cleared it"
+    },
+    {
+     "id": "C17a",
+     "verdict": "PASS",
+     "detail": "limit 40 to 60 cm applied 0.6 s after saving; an object at 50 cm then warned; volume set to 20; stored in flash"
+    },
+    {
+     "id": "C17b",
+     "verdict": "PASS",
+     "detail": "after a restart without any network the limit is 60 cm and an object at 50 cm warns"
+    },
+    {
+     "id": "C18",
+     "verdict": "PASS",
+     "detail": "tracks 1 4 14 75 for local time 03:00 (expected 1 4 14 75); spacing 716, 814 ms"
+    },
+    {
+     "id": "C19",
+     "verdict": "PASS",
+     "detail": "without the player the time button gives 2 beeps of 324 ms; the server sees voice_ok false"
+    },
+    {
+     "id": "C20",
+     "verdict": "PASS",
+     "detail": "a 20 ms contact gave 0 events, a 60 ms press gave 1"
+    },
+    {
+     "id": "C21",
+     "verdict": "PASS",
+     "detail": "30 obstacle episodes in 60 s gave 6 stored events (at most one per 10 s per kind)"
+    },
+    {
+     "id": "C22",
+     "verdict": "PASS",
+     "detail": "45 events raised without Wi-Fi; buffer held 24, the SOS among them; after reconnection the SOS and 23 other events were stored; queue refusals 0"
+    },
+    {
+     "id": "C23",
+     "verdict": "PASS",
+     "detail": "fault code 66 ms after the bus failed; event stored; sensor back in service 5.5 s after the bus recovered"
+    },
+    {
+     "id": "C24",
+     "verdict": "PASS",
+     "detail": "no fix: event and telemetry carry no position; with a fix the age is under 2 s; 40 s after the module went silent the age sent is 37 s"
+    },
+    {
+     "id": "C25",
+     "verdict": "PASS",
+     "detail": "server refused 10 posts; the boot event stayed in the buffer; retry interval settled at 15.0 s"
+    },
+    {
+     "id": "C26a",
+     "verdict": "PASS",
+     "detail": "81 files on the card: spoken warnings played as tracks 77 78 79 80 "
+    },
+    {
+     "id": "C26b",
+     "verdict": "PASS",
+     "detail": "76 files on the card: no spoken warning, beeps unchanged"
+    },
+    {
+     "id": "C27",
+     "verdict": "PASS",
+     "detail": "reply lost after the server had stored the SOS; the stick sent it again; the server holds 1 SOS row; one delivery code"
+    },
+    {
+     "id": "C28",
+     "verdict": "PASS",
+     "detail": "32-bit millisecond counter wrapped during an obstacle warning: longest beep period 463 ms (rule 440); an SOS after the wrap was stored with a time error of 0.3 s"
+    },
+    {
+     "id": "C29",
+     "verdict": "PASS",
+     "detail": "no clock module and no network: 'time unknown' code; after the network time arrived the time was spoken (4 tracks)"
+    },
+    {
+     "id": "C30",
+     "verdict": "PASS",
+     "detail": "clock module had lost power: flagged at start, set from network time, reported as valid"
+    },
+    {
+     "id": "C31",
+     "verdict": "PASS",
+     "detail": "fire started 300 ms into the 'find the stick' code: fire rhythm audible after 236 ms"
+    },
+    {
+     "id": "C32",
+     "verdict": "PASS",
+     "detail": "network time blocked, clock module valid: 14 posts attempted; SOS stored"
+    },
+    {
+     "id": "C33",
+     "verdict": "PASS",
+     "detail": "switched on with the tip in water: water reported yes while wet, no after drying, yes when wet again"
+    },
+    {
+     "id": "C34",
+     "verdict": "PASS",
+     "detail": "family answered the SOS and asked the stick to beep 1 s later: answer code sounded, find-the-stick code sounded"
+    },
+    {
+     "id": "C35",
+     "verdict": "PASS",
+     "detail": "ultrasonic module disconnected: fault code sounded; server received the event"
+    },
+    {
+     "id": "C36",
+     "verdict": "PASS",
+     "detail": "restart 90 s later with Wi-Fi: SOS stored (server time of the press off by 3.1 s)"
+    }
+   ]
+  }
+ },
+ "e2": {
+  "n_trials": 12800,
+  "missed": 0,
+  "cells": {
+   "0_1": {
+    "design": {
+     "n": 400,
+     "median": 486.203,
+     "p95": 533.4131,
+     "p99": 538.33335,
+     "max": 539.662,
+     "min": 432.251,
+     "over1s": 0
+    },
+    "single": {
+     "n": 400,
+     "median": 498.423,
+     "p95": 791.46025,
+     "p99": 929.8846999999997,
+     "max": 1146.509,
+     "min": 371.184,
+     "over1s": 3
+    },
+    "diff_p95_mean": 235.2033399999998,
+    "diff_p95_ci": [
+     201.2291149999997,
+     272.95632999999987
+    ],
+    "p": 0.001953125,
+    "rb": 1.0,
+    "seeds_pos": 10,
+    "holm": 0.03125
+   },
+   "0_2": {
+    "design": {
+     "n": 400,
+     "median": 165.99099999999999,
+     "p95": 212.7272,
+     "p99": 216.1422,
+     "max": 217.298,
+     "min": 108.187,
+     "over1s": 0
+    },
+    "single": {
+     "n": 400,
+     "median": 164.0125,
+     "p95": 336.14899999999994,
+     "p99": 482.82372999999984,
+     "max": 708.303,
+     "min": 30.754,
+     "over1s": 0
+    },
+    "diff_p95_mean": 88.5285199999998,
+    "diff_p95_ci": [
+     41.54172499999979,
+     138.24998999999985
+    ],
+    "p": 0.009765625,
+    "rb": 0.8909090909090909,
+    "seeds_pos": 9,
+    "holm": 0.03125
+   },
+   "0_3": {
+    "design": {
+     "n": 400,
+     "median": 128.6895,
+     "p95": 166.55145,
+     "p99": 173.13072,
+     "max": 183.982,
+     "min": 98.362,
+     "over1s": 0
+    },
+    "single": {
+     "n": 400,
+     "median": 130.517,
+     "p95": 369.2838999999988,
+     "p99": 589.2923399999995,
+     "max": 869.293,
+     "min": 85.662,
+     "over1s": 0
+    },
+    "diff_p95_mean": 197.80480499999973,
+    "diff_p95_ci": [
+     148.09553999999972,
+     255.48157499999985
+    ],
+    "p": 0.001953125,
+    "rb": 1.0,
+    "seeds_pos": 10,
+    "holm": 0.03125
+   },
+   "0_4": {
+    "design": {
+     "n": 400,
+     "median": 269.046,
+     "p95": 319.97819999999996,
+     "p99": 324.39726,
+     "max": 325.064,
+     "min": 217.172,
+     "over1s": 0
+    },
+    "single": {
+     "n": 400,
+     "median": 282.702,
+     "p95": 564.6775999999996,
+     "p99": 679.5870999999997,
+     "max": 979.678,
+     "min": 150.979,
+     "over1s": 0
+    },
+    "diff_p95_mean": 181.66955499999983,
+    "diff_p95_ci": [
+     125.17218499999971,
+     235.51469499999985
+    ],
+    "p": 0.001953125,
+    "rb": 1.0,
+    "seeds_pos": 10,
+    "holm": 0.03125
+   },
+   "1_1": {
+    "design": {
+     "n": 400,
+     "median": 489.50250000000005,
+     "p95": 536.6704,
+     "p99": 540.49731,
+     "max": 541.055,
+     "min": 432.196,
+     "over1s": 0
+    },
+    "single": {
+     "n": 400,
+     "median": 1013.2795000000001,
+     "p95": 4570.136699999995,
+     "p99": 6224.774789999997,
+     "max": 11292.143,
+     "min": 23.583,
+     "over1s": 202
+    },
+    "diff_p95_mean": 3816.2585399999975,
+    "diff_p95_ci": [
+     3525.200159999994,
+     4107.433999999999
+    ],
+    "p": 0.001953125,
+    "rb": 1.0,
+    "seeds_pos": 10,
+    "holm": 0.03125
+   },
+   "1_2": {
+    "design": {
+     "n": 400,
+     "median": 161.9915,
+     "p95": 210.73364999999998,
+     "p99": 215.38026,
+     "max": 217.349,
+     "min": 108.338,
+     "over1s": 0
+    },
+    "single": {
+     "n": 400,
+     "median": 253.654,
+     "p95": 2995.1608499999993,
+     "p99": 4901.121759999997,
+     "max": 6109.103,
+     "min": 17.422,
+     "over1s": 121
+    },
+    "diff_p95_mean": 2645.260674999998,
+    "diff_p95_ci": [
+     2219.381344999999,
+     3077.740909999998
+    ],
+    "p": 0.001953125,
+    "rb": 1.0,
+    "seeds_pos": 10,
+    "holm": 0.03125
+   },
+   "1_3": {
+    "design": {
+     "n": 400,
+     "median": 126.064,
+     "p95": 162.68689999999998,
+     "p99": 173.13411000000002,
+     "max": 174.458,
+     "min": 98.128,
+     "over1s": 0
+    },
+    "single": {
+     "n": 400,
+     "median": 392.95349999999996,
+     "p95": 4810.279349999996,
+     "p99": 6615.561519999999,
+     "max": 9098.173,
+     "min": 24.983,
+     "over1s": 128
+    },
+    "diff_p95_mean": 4077.1972649999966,
+    "diff_p95_ci": [
+     3409.0339649999964,
+     4604.329794999998
+    ],
+    "p": 0.001953125,
+    "rb": 1.0,
+    "seeds_pos": 10,
+    "holm": 0.03125
+   },
+   "1_4": {
+    "design": {
+     "n": 400,
+     "median": 272.37350000000004,
+     "p95": 320.3001,
+     "p99": 324.41905999999994,
+     "max": 326.029,
+     "min": 216.912,
+     "over1s": 0
+    },
+    "single": {
+     "n": 400,
+     "median": 573.3054999999999,
+     "p95": 4316.649399999999,
+     "p99": 5591.543069999999,
+     "max": 7890.907,
+     "min": 119.342,
+     "over1s": 155
+    },
+    "diff_p95_mean": 3522.0666899999983,
+    "diff_p95_ci": [
+     2987.276454999999,
+     4030.1298849999985
+    ],
+    "p": 0.001953125,
+    "rb": 1.0,
+    "seeds_pos": 10,
+    "holm": 0.03125
+   },
+   "2_1": {
+    "design": {
+     "n": 400,
+     "median": 489.6935,
+     "p95": 532.6698,
+     "p99": 537.1217,
+     "max": 539.446,
+     "min": 433.065,
+     "over1s": 0
+    },
+    "single": {
+     "n": 400,
+     "median": 512.3679999999999,
+     "p95": 5439.390399999999,
+     "p99": 5463.84382,
+     "max": 5477.364,
+     "min": 426.578,
+     "over1s": 130
+    },
+    "diff_p95_mean": 4869.073114999999,
+    "diff_p95_ci": [
+     4822.729595,
+     4905.422885
+    ],
+    "p": 0.001953125,
+    "rb": 1.0,
+    "seeds_pos": 10,
+    "holm": 0.03125
+   },
+   "2_2": {
+    "design": {
+     "n": 400,
+     "median": 156.8225,
+     "p95": 208.31115,
+     "p99": 214.82997999999998,
+     "max": 217.095,
+     "min": 107.985,
+     "over1s": 0
+    },
+    "single": {
+     "n": 400,
+     "median": 181.1025,
+     "p95": 4626.726899999999,
+     "p99": 5105.1349,
+     "max": 5374.737,
+     "min": 108.638,
+     "over1s": 99
+    },
+    "diff_p95_mean": 4095.2821649999983,
+    "diff_p95_ci": [
+     3808.854049999999,
+     4346.523139999999
+    ],
+    "p": 0.001953125,
+    "rb": 1.0,
+    "seeds_pos": 10,
+    "holm": 0.03125
+   },
+   "2_3": {
+    "design": {
+     "n": 400,
+     "median": 125.41900000000001,
+     "p95": 164.09304999999998,
+     "p99": 173.39709,
+     "max": 183.727,
+     "min": 98.319,
+     "over1s": 0
+    },
+    "single": {
+     "n": 400,
+     "median": 139.9235,
+     "p95": 4549.68625,
+     "p99": 5071.407829999999,
+     "max": 5171.364,
+     "min": 98.659,
+     "over1s": 101
+    },
+    "diff_p95_mean": 4043.180604999999,
+    "diff_p95_ci": [
+     3668.8305850000006,
+     4393.052659999999
+    ],
+    "p": 0.001953125,
+    "rb": 1.0,
+    "seeds_pos": 10,
+    "holm": 0.03125
+   },
+   "2_4": {
+    "design": {
+     "n": 400,
+     "median": 267.27049999999997,
+     "p95": 318.10459999999995,
+     "p99": 323.712,
+     "max": 324.633,
+     "min": 217.162,
+     "over1s": 0
+    },
+    "single": {
+     "n": 400,
+     "median": 286.298,
+     "p95": 5057.4729499999985,
+     "p99": 5232.90516,
+     "max": 5254.568,
+     "min": 217.081,
+     "over1s": 106
+    },
+    "diff_p95_mean": 4555.713074999999,
+    "diff_p95_ci": [
+     4338.258045,
+     4720.819284999999
+    ],
+    "p": 0.001953125,
+    "rb": 1.0,
+    "seeds_pos": 10,
+    "holm": 0.03125
+   },
+   "3_1": {
+    "design": {
+     "n": 400,
+     "median": 487.0515,
+     "p95": 536.967,
+     "p99": 538.77607,
+     "max": 541.172,
+     "min": 432.137,
+     "over1s": 0
+    },
+    "single": {
+     "n": 400,
+     "median": 649.2325000000001,
+     "p95": 2089.1065999999987,
+     "p99": 2819.74633,
+     "max": 2884.315,
+     "min": 433.095,
+     "over1s": 150
+    },
+    "diff_p95_mean": 1586.2766149999995,
+    "diff_p95_ci": [
+     1417.5911999999994,
+     1761.0692449999995
+    ],
+    "p": 0.001953125,
+    "rb": 1.0,
+    "seeds_pos": 10,
+    "holm": 0.03125
+   },
+   "3_2": {
+    "design": {
+     "n": 400,
+     "median": 165.208,
+     "p95": 211.73825,
+     "p99": 215.46192000000002,
+     "max": 216.089,
+     "min": 108.382,
+     "over1s": 0
+    },
+    "single": {
+     "n": 400,
+     "median": 324.012,
+     "p95": 1918.3107499999987,
+     "p99": 2467.99143,
+     "max": 2554.31,
+     "min": 108.451,
+     "over1s": 127
+    },
+    "diff_p95_mean": 1715.4547199999997,
+    "diff_p95_ci": [
+     1580.71625,
+     1846.2741549999996
+    ],
+    "p": 0.001953125,
+    "rb": 1.0,
+    "seeds_pos": 10,
+    "holm": 0.03125
+   },
+   "3_3": {
+    "design": {
+     "n": 400,
+     "median": 126.04750000000001,
+     "p95": 163.81914999999998,
+     "p99": 173.49000999999998,
+     "max": 182.813,
+     "min": 98.128,
+     "over1s": 0
+    },
+    "single": {
+     "n": 400,
+     "median": 191.1525,
+     "p95": 2021.7934999999995,
+     "p99": 2469.12237,
+     "max": 2535.211,
+     "min": 60.501,
+     "over1s": 109
+    },
+    "diff_p95_mean": 1743.4855749999992,
+    "diff_p95_ci": [
+     1620.6159849999992,
+     1850.4580649999994
+    ],
+    "p": 0.001953125,
+    "rb": 1.0,
+    "seeds_pos": 10,
+    "holm": 0.03125
+   },
+   "3_4": {
+    "design": {
+     "n": 400,
+     "median": 267.685,
+     "p95": 316.76795,
+     "p99": 321.54212,
+     "max": 324.468,
+     "min": 216.973,
+     "over1s": 0
+    },
+    "single": {
+     "n": 400,
+     "median": 408.0985,
+     "p95": 1912.2918999999958,
+     "p99": 2617.32402,
+     "max": 2659.071,
+     "min": 217.532,
+     "over1s": 122
+    },
+    "diff_p95_mean": 1657.7713249999993,
+    "diff_p95_ci": [
+     1476.4788349999992,
+     1876.3039249999995
+    ],
+    "p": 0.001953125,
+    "rb": 1.0,
+    "seeds_pos": 10,
+    "holm": 0.03125
+   }
+  },
+  "equiv": {
+   "1_1": {
+    "mean": 1.8270000000000095,
+    "ci": [
+     -4.863399999999984,
+     7.9077000000000055
+    ],
+    "tost_p": 0.020421189748600087,
+    "maxabs": 19.16149999999999,
+    "holm": 0.06916664469569334
+   },
+   "2_1": {
+    "mean": 2.4903500000000007,
+    "ci": [
+     -1.743450000000007,
+     6.500550000000016
+    ],
+    "tost_p": 0.004001100270744095,
+    "maxabs": 12.233000000000061,
+    "holm": 0.03200880216595276
+   },
+   "3_1": {
+    "mean": 1.367650000000009,
+    "ci": [
+     -2.685649999999987,
+     5.471350000000013
+    ],
+    "tost_p": 0.0017870898731671644,
+    "maxabs": 11.304499999999962,
+    "holm": 0.017870898731671643
+   },
+   "1_2": {
+    "mean": -3.548400000000001,
+    "ci": [
+     -10.200400000000005,
+     4.110800000000009
+    ],
+    "tost_p": 0.06543566266568424,
+    "maxabs": 19.374500000000012,
+    "holm": 0.13087132533136847
+   },
+   "2_2": {
+    "mean": -6.416499999999999,
+    "ci": [
+     -13.13985,
+     0.13570000000000276
+    ],
+    "tost_p": 0.17395295884623896,
+    "maxabs": 22.055499999999995,
+    "holm": 0.17395295884623896
+   },
+   "3_2": {
+    "mean": -1.1072000000000002,
+    "ci": [
+     -7.102550000000008,
+     5.519200000000003
+    ],
+    "tost_p": 0.013811085778127952,
+    "maxabs": 17.637999999999977,
+    "holm": 0.06905542889063976
+   },
+   "1_3": {
+    "mean": -4.125050000000006,
+    "ci": [
+     -8.360400000000011,
+     0.2396999999999892
+    ],
+    "tost_p": 0.017291661173923334,
+    "maxabs": 12.637,
+    "holm": 0.06916664469569334
+   },
+   "2_3": {
+    "mean": -3.994900000000004,
+    "ci": [
+     -7.860900000000005,
+     0.22484999999999786
+    ],
+    "tost_p": 0.011095691617137637,
+    "maxabs": 15.676000000000016,
+    "holm": 0.06657414970282582
+   },
+   "3_3": {
+    "mean": -2.979650000000008,
+    "ci": [
+     -5.641750000000011,
+     -0.6168500000000094
+    ],
+    "tost_p": 0.00030279232273444645,
+    "maxabs": 11.877499999999984,
+    "holm": 0.0036335078728133574
+   },
+   "1_4": {
+    "mean": 3.397500000000008,
+    "ci": [
+     -0.6906999999999869,
+     7.752000000000033
+    ],
+    "tost_p": 0.00946718246637692,
+    "maxabs": 15.915500000000065,
+    "holm": 0.06627027726463844
+   },
+   "2_4": {
+    "mean": -1.5712500000000034,
+    "ci": [
+     -4.791899999999998,
+     1.918999999999977
+    ],
+    "tost_p": 0.0006451924759434124,
+    "maxabs": 8.802500000000009,
+    "holm": 0.007097117235377537
+   },
+   "3_4": {
+    "mean": -0.9187499999999943,
+    "ci": [
+     -5.683500000000015,
+     3.7067500000000164
+    ],
+    "tost_p": 0.00293513623509134,
+    "maxabs": 11.631000000000029,
+    "holm": 0.02641622611582206
+   }
+  },
+  "equiv_n_sig": 5,
+  "equiv_n": 12,
+  "equiv_ci_absmax": 13.13985,
+  "ext": {
+   "seeds": 40,
+   "n_trials": 25600,
+   "max": 541.172,
+   "missed": 0,
+   "equiv": {
+    "1_1": {
+     "mean": 1.561175,
+     "ci": [
+      -1.5550750000000009,
+      4.779199999999996
+     ],
+     "tost_p": 3.7353846656967007e-06,
+     "holm": 4.016798619161943e-06
+    },
+    "2_1": {
+     "mean": -0.039887500000003226,
+     "ci": [
+      -3.430237499999997,
+      3.0483875000000014
+     ],
+     "tost_p": 3.4282770899896065e-07,
+     "holm": 2.3997939629927245e-06
+    },
+    "3_1": {
+     "mean": -1.0350374999999956,
+     "ci": [
+      -3.898112499999995,
+      1.7624750000000062
+     ],
+     "tost_p": 2.2022861467796417e-07,
+     "holm": 1.7618289174237134e-06
+    },
+    "1_2": {
+     "mean": 0.040187500000000397,
+     "ci": [
+      -3.371350000000001,
+      3.6090874999999967
+     ],
+     "tost_p": 1.3332944347220167e-06,
+     "holm": 4.016798619161943e-06
+    },
+    "2_2": {
+     "mean": -0.07079999999999842,
+     "ci": [
+      -3.4483875,
+      3.301799999999999
+     ],
+     "tost_p": 7.583644096031961e-07,
+     "holm": 3.7918220480159803e-06
+    },
+    "3_2": {
+     "mean": 1.3727750000000007,
+     "ci": [
+      -1.5793624999999991,
+      4.413499999999997
+     ],
+     "tost_p": 1.0041996547904857e-06,
+     "holm": 4.016798619161943e-06
+    },
+    "1_3": {
+     "mean": -2.173712500000003,
+     "ci": [
+      -4.0369125000000015,
+      -0.33696249999999955
+     ],
+     "tost_p": 2.813076438457074e-10,
+     "holm": 3.0943840823027813e-09
+    },
+    "2_3": {
+     "mean": -1.9604125000000043,
+     "ci": [
+      -4.003000000000003,
+      0.1143624999999961
+     ],
+     "tost_p": 2.2202898408707483e-09,
+     "holm": 2.2202898408707483e-08
+    },
+    "3_3": {
+     "mean": -1.4156125000000022,
+     "ci": [
+      -3.2927125000000026,
+      0.520825
+     ],
+     "tost_p": 6.646849737279581e-11,
+     "holm": 7.976219684735497e-10
+    },
+    "1_4": {
+     "mean": 0.185374999999992,
+     "ci": [
+      -3.181925000000004,
+      3.348174999999988
+     ],
+     "tost_p": 5.794057193720265e-07,
+     "holm": 3.476434316232159e-06
+    },
+    "2_4": {
+     "mean": -0.7728625000000079,
+     "ci": [
+      -3.411062500000007,
+      1.8121124999999936
+     ],
+     "tost_p": 1.871464927472033e-08,
+     "holm": 1.6843184347248297e-07
+    },
+    "3_4": {
+     "mean": 0.3609249999999918,
+     "ci": [
+      -3.064000000000006,
+      3.6591999999999887
+     ],
+     "tost_p": 1.338583774258542e-06,
+     "holm": 4.016798619161943e-06
+    }
+   },
+   "n_sig": 12,
+   "holm_max": 4.016798619161943e-06,
+   "mean_absmax": 2.173712500000003,
+   "ci_absmax": 4.779199999999996,
+   "p95_by_cond": {
+    "online": 517.92545,
+    "slow link": 521.09925,
+    "server unreachable": 518.2570999999999,
+    "no access point": 517.5986499999999
+   }
+  },
+  "equiv_all_holm_max": 0.17395295884623896,
+  "equiv_maxabs_mean": 6.416499999999999,
+  "design_by_kind": {
+   "water": {
+    "median": 488.2285,
+    "p95": 536.04015,
+    "max": 541.172,
+    "min": 432.137
+   },
+   "obstacle": {
+    "median": 163.341,
+    "p95": 211.19039999999998,
+    "max": 217.349,
+    "min": 107.985
+   },
+   "drop": {
+    "median": 126.642,
+    "p95": 164.21405000000001,
+    "max": 183.982,
+    "min": 98.128
+   },
+   "fire": {
+    "median": 269.161,
+    "p95": 318.90565,
+    "max": 326.029,
+    "min": 216.912
+   }
+  },
+  "design_max": 541.172,
+  "single_max": 11292.143,
+  "single_over1s_frac": {
+   "online": 0.001875,
+   "slow link": 0.37875,
+   "server unreachable": 0.2725,
+   "no access point": 0.3175
+  },
+  "design_over1s": 0,
+  "single_p95_by_cond": {
+   "online": 640.8717499999999,
+   "slow link": 4298.32575,
+   "server unreachable": 5076.3314,
+   "no access point": 2039.32265
+  },
+  "design_p95_by_cond": {
+   "online": 517.9611,
+   "slow link": 523.10435,
+   "server unreachable": 518.6051,
+   "no access point": 518.9883
+  },
+  "sens": {
+   "design_adc200": {
+    "n": 3200,
+    "median": 207.4175,
+    "p95": 479.5378,
+    "max": 500.366,
+    "p95_by_cond": {
+     "online": 477.2383,
+     "slow link": 479.40844999999996,
+     "server unreachable": 478.34484999999995,
+     "no access point": 481.69804999999997
+    },
+    "median_by_kind": {
+     "water": 450.621,
+     "obstacle": 161.1325,
+     "drop": 127.504,
+     "fire": 251.464
+    },
+    "over1s_frac": 0.0
+   },
+   "design_adc30": {
+    "n": 3200,
+    "median": 214.788,
+    "p95": 513.4052,
+    "max": 537.041,
+    "p95_by_cond": {
+     "online": 513.4055,
+     "slow link": 508.71430000000004,
+     "server unreachable": 510.6629,
+     "no access point": 518.64035
+    },
+    "median_by_kind": {
+     "water": 481.462,
+     "obstacle": 164.2655,
+     "drop": 126.507,
+     "fire": 265.331
+    },
+    "over1s_frac": 0.0
+   },
+   "design_scan1200": {
+    "n": 3200,
+    "median": 217.2805,
+    "p95": 517.9912499999999,
+    "max": 540.726,
+    "p95_by_cond": {
+     "online": 517.9745499999999,
+     "slow link": 518.6973,
+     "server unreachable": 518.30715,
+     "no access point": 516.4879999999999
+    },
+    "median_by_kind": {
+     "water": 486.898,
+     "obstacle": 162.503,
+     "drop": 127.493,
+     "fire": 269.55449999999996
+    },
+    "over1s_frac": 0.0
+   },
+   "design_scan4800": {
+    "n": 3200,
+    "median": 217.2805,
+    "p95": 517.9912499999999,
+    "max": 540.726,
+    "p95_by_cond": {
+     "online": 517.9745499999999,
+     "slow link": 518.6973,
+     "server unreachable": 518.30715,
+     "no access point": 516.4879999999999
+    },
+    "median_by_kind": {
+     "water": 486.898,
+     "obstacle": 162.503,
+     "drop": 127.493,
+     "fire": 269.55449999999996
+    },
+    "over1s_frac": 0.0
+   },
+   "design_tls3000": {
+    "n": 3200,
+    "median": 217.2805,
+    "p95": 517.9912499999999,
+    "max": 540.726,
+    "p95_by_cond": {
+     "online": 517.9745499999999,
+     "slow link": 518.6973,
+     "server unreachable": 518.30715,
+     "no access point": 516.4879999999999
+    },
+    "median_by_kind": {
+     "water": 486.898,
+     "obstacle": 162.503,
+     "drop": 127.493,
+     "fire": 269.55449999999996
+    },
+    "over1s_frac": 0.0
+   },
+   "design_tls500": {
+    "n": 3200,
+    "median": 217.2805,
+    "p95": 517.9912499999999,
+    "max": 540.726,
+    "p95_by_cond": {
+     "online": 517.9745499999999,
+     "slow link": 518.6973,
+     "server unreachable": 518.30715,
+     "no access point": 516.4879999999999
+    },
+    "median_by_kind": {
+     "water": 486.898,
+     "obstacle": 162.503,
+     "drop": 127.493,
+     "fire": 269.55449999999996
+    },
+    "over1s_frac": 0.0
+   },
+   "single_scan1200": {
+    "n": 3200,
+    "median": 310.936,
+    "p95": 3748.7856499999994,
+    "max": 11292.143,
+    "p95_by_cond": {
+     "online": 600.61255,
+     "slow link": 4243.259849999999,
+     "server unreachable": 4985.137399999999,
+     "no access point": 1487.456249999999
+    },
+    "median_by_kind": {
+     "water": 521.441,
+     "obstacle": 189.9945,
+     "drop": 142.183,
+     "fire": 294.66499999999996
+    },
+    "over1s_frac": 0.214375
+   },
+   "single_scan4800": {
+    "n": 3200,
+    "median": 497.88300000000004,
+    "p95": 4248.5492,
+    "max": 14430.973,
+    "p95_by_cond": {
+     "online": 604.6579499999998,
+     "slow link": 4195.658999999998,
+     "server unreachable": 5077.36755,
+     "no access point": 4203.3311
+    },
+    "median_by_kind": {
+     "water": 718.7014999999999,
+     "obstacle": 207.3985,
+     "drop": 177.4185,
+     "fire": 323.74850000000004
+    },
+    "over1s_frac": 0.39
+   },
+   "single_tls3000": {
+    "n": 3200,
+    "median": 381.068,
+    "p95": 3748.7846999999992,
+    "max": 11292.143,
+    "p95_by_cond": {
+     "online": 612.4987999999994,
+     "slow link": 4243.259849999999,
+     "server unreachable": 4985.137399999999,
+     "no access point": 2064.218249999999
+    },
+    "median_by_kind": {
+     "water": 526.0005,
+     "obstacle": 191.5575,
+     "drop": 144.207,
+     "fire": 301.671
+    },
+    "over1s_frac": 0.2421875
+   },
+   "single_tls500": {
+    "n": 3200,
+    "median": 374.3435,
+    "p95": 3738.805899999997,
+    "max": 11292.143,
+    "p95_by_cond": {
+     "online": 638.7313499999999,
+     "slow link": 4165.628549999997,
+     "server unreachable": 4985.137399999999,
+     "no access point": 2064.218249999999
+    },
+    "median_by_kind": {
+     "water": 525.3695,
+     "obstacle": 191.7775,
+     "drop": 144.775,
+     "fire": 301.671
+    },
+    "over1s_frac": 0.2421875
+   }
+  }
+ },
+ "e3": {
+  "a": {
+   "design": {
+    "water": {
+     "points": [
+      {
+       "dur": 20.0,
+       "hit": 0,
+       "n": 400,
+       "p": 0.0,
+       "ci": [
+        0.0,
+        0.009512294482932589
+       ]
+      },
+      {
+       "dur": 40.0,
+       "hit": 0,
+       "n": 400,
+       "p": 0.0,
+       "ci": [
+        0.0,
+        0.009512294482932589
+       ]
+      },
+      {
+       "dur": 60.0,
+       "hit": 0,
+       "n": 400,
+       "p": 0.0,
+       "ci": [
+        0.0,
+        0.009512294482932589
+       ]
+      },
+      {
+       "dur": 80.0,
+       "hit": 0,
+       "n": 400,
+       "p": 0.0,
+       "ci": [
+        0.0,
+        0.009512294482932589
+       ]
+      },
+      {
+       "dur": 100.0,
+       "hit": 0,
+       "n": 400,
+       "p": 0.0,
+       "ci": [
+        0.0,
+        0.009512294482932589
+       ]
+      },
+      {
+       "dur": 150.0,
+       "hit": 0,
+       "n": 400,
+       "p": 0.0,
+       "ci": [
+        0.0,
+        0.009512294482932589
+       ]
+      },
+      {
+       "dur": 200.0,
+       "hit": 0,
+       "n": 400,
+       "p": 0.0,
+       "ci": [
+        0.0,
+        0.009512294482932589
+       ]
+      },
+      {
+       "dur": 250.0,
+       "hit": 0,
+       "n": 400,
+       "p": 0.0,
+       "ci": [
+        0.0,
+        0.009512294482932589
+       ]
+      },
+      {
+       "dur": 300.0,
+       "hit": 0,
+       "n": 400,
+       "p": 0.0,
+       "ci": [
+        0.0,
+        0.009512294482932589
+       ]
+      },
+      {
+       "dur": 400.0,
+       "hit": 0,
+       "n": 400,
+       "p": 0.0,
+       "ci": [
+        0.0,
+        0.009512294482932589
+       ]
+      },
+      {
+       "dur": 500.0,
+       "hit": 243,
+       "n": 400,
+       "p": 0.6075,
+       "ci": [
+        0.5588413829529784,
+        0.6541134737331913
+       ]
+      },
+      {
+       "dur": 700.0,
+       "hit": 400,
+       "n": 400,
+       "p": 1.0,
+       "ci": [
+        0.9904877055170676,
+        1.0
+       ]
+      }
+     ],
+     "d50": 482.30452674897117,
+     "longest_ignored": 400.0,
+     "shortest_always": 700.0
+    },
+    "obstacle": {
+     "points": [
+      {
+       "dur": 20.0,
+       "hit": 0,
+       "n": 400,
+       "p": 0.0,
+       "ci": [
+        0.0,
+        0.009512294482932589
+       ]
+      },
+      {
+       "dur": 40.0,
+       "hit": 0,
+       "n": 400,
+       "p": 0.0,
+       "ci": [
+        0.0,
+        0.009512294482932589
+       ]
+      },
+      {
+       "dur": 60.0,
+       "hit": 0,
+       "n": 400,
+       "p": 0.0,
+       "ci": [
+        0.0,
+        0.009512294482932589
+       ]
+      },
+      {
+       "dur": 80.0,
+       "hit": 0,
+       "n": 400,
+       "p": 0.0,
+       "ci": [
+        0.0,
+        0.009512294482932589
+       ]
+      },
+      {
+       "dur": 100.0,
+       "hit": 0,
+       "n": 400,
+       "p": 0.0,
+       "ci": [
+        0.0,
+        0.009512294482932589
+       ]
+      },
+      {
+       "dur": 150.0,
+       "hit": 164,
+       "n": 400,
+       "p": 0.41,
+       "ci": [
+        0.36287947725789615,
+        0.4588327357490317
+       ]
+      },
+      {
+       "dur": 200.0,
+       "hit": 359,
+       "n": 400,
+       "p": 0.8975,
+       "ci": [
+        0.8638965786906025,
+        0.923541147195466
+       ]
+      },
+      {
+       "dur": 250.0,
+       "hit": 400,
+       "n": 400,
+       "p": 1.0,
+       "ci": [
+        0.9904877055170676,
+        1.0
+       ]
+      },
+      {
+       "dur": 300.0,
+       "hit": 400,
+       "n": 400,
+       "p": 1.0,
+       "ci": [
+        0.9904877055170676,
+        1.0
+       ]
+      },
+      {
+       "dur": 400.0,
+       "hit": 400,
+       "n": 400,
+       "p": 1.0,
+       "ci": [
+        0.9904877055170676,
+        1.0
+       ]
+      },
+      {
+       "dur": 500.0,
+       "hit": 400,
+       "n": 400,
+       "p": 1.0,
+       "ci": [
+        0.9904877055170676,
+        1.0
+       ]
+      },
+      {
+       "dur": 700.0,
+       "hit": 400,
+       "n": 400,
+       "p": 1.0,
+       "ci": [
+        0.9904877055170676,
+        1.0
+       ]
+      }
+     ],
+     "d50": 159.23076923076923,
+     "longest_ignored": 100.0,
+     "shortest_always": 250.0
+    },
+    "drop": {
+     "points": [
+      {
+       "dur": 20.0,
+       "hit": 0,
+       "n": 400,
+       "p": 0.0,
+       "ci": [
+        0.0,
+        0.009512294482932589
+       ]
+      },
+      {
+       "dur": 40.0,
+       "hit": 0,
+       "n": 400,
+       "p": 0.0,
+       "ci": [
+        0.0,
+        0.009512294482932589
+       ]
+      },
+      {
+       "dur": 60.0,
+       "hit": 0,
+       "n": 400,
+       "p": 0.0,
+       "ci": [
+        0.0,
+        0.009512294482932589
+       ]
+      },
+      {
+       "dur": 80.0,
+       "hit": 6,
+       "n": 400,
+       "p": 0.015,
+       "ci": [
+        0.006892291879069094,
+        0.03233463376937552
+       ]
+      },
+      {
+       "dur": 100.0,
+       "hit": 32,
+       "n": 400,
+       "p": 0.08,
+       "ci": [
+        0.05723575025883348,
+        0.1107545771068299
+       ]
+      },
+      {
+       "dur": 150.0,
+       "hit": 365,
+       "n": 400,
+       "p": 0.9125,
+       "ci": [
+        0.8807392671025897,
+        0.936413089948991
+       ]
+      },
+      {
+       "dur": 200.0,
+       "hit": 400,
+       "n": 400,
+       "p": 1.0,
+       "ci": [
+        0.9904877055170676,
+        1.0
+       ]
+      },
+      {
+       "dur": 250.0,
+       "hit": 400,
+       "n": 400,
+       "p": 1.0,
+       "ci": [
+        0.9904877055170676,
+        1.0
+       ]
+      },
+      {
+       "dur": 300.0,
+       "hit": 400,
+       "n": 400,
+       "p": 1.0,
+       "ci": [
+        0.9904877055170676,
+        1.0
+       ]
+      },
+      {
+       "dur": 400.0,
+       "hit": 400,
+       "n": 400,
+       "p": 1.0,
+       "ci": [
+        0.9904877055170676,
+        1.0
+       ]
+      },
+      {
+       "dur": 500.0,
+       "hit": 400,
+       "n": 400,
+       "p": 1.0,
+       "ci": [
+        0.9904877055170676,
+        1.0
+       ]
+      },
+      {
+       "dur": 700.0,
+       "hit": 400,
+       "n": 400,
+       "p": 1.0,
+       "ci": [
+        0.9904877055170676,
+        1.0
+       ]
+      }
+     ],
+     "d50": 125.22522522522522,
+     "longest_ignored": 60.0,
+     "shortest_always": 200.0
+    },
+    "fire": {
+     "points": [
+      {
+       "dur": 20.0,
+       "hit": 0,
+       "n": 400,
+       "p": 0.0,
+       "ci": [
+        0.0,
+        0.009512294482932589
+       ]
+      },
+      {
+       "dur": 40.0,
+       "hit": 0,
+       "n": 400,
+       "p": 0.0,
+       "ci": [
+        0.0,
+        0.009512294482932589
+       ]
+      },
+      {
+       "dur": 60.0,
+       "hit": 0,
+       "n": 400,
+       "p": 0.0,
+       "ci": [
+        0.0,
+        0.009512294482932589
+       ]
+      },
+      {
+       "dur": 80.0,
+       "hit": 0,
+       "n": 400,
+       "p": 0.0,
+       "ci": [
+        0.0,
+        0.009512294482932589
+       ]
+      },
+      {
+       "dur": 100.0,
+       "hit": 0,
+       "n": 400,
+       "p": 0.0,
+       "ci": [
+        0.0,
+        0.009512294482932589
+       ]
+      },
+      {
+       "dur": 150.0,
+       "hit": 0,
+       "n": 400,
+       "p": 0.0,
+       "ci": [
+        0.0,
+        0.009512294482932589
+       ]
+      },
+      {
+       "dur": 200.0,
+       "hit": 0,
+       "n": 400,
+       "p": 0.0,
+       "ci": [
+        0.0,
+        0.009512294482932589
+       ]
+      },
+      {
+       "dur": 250.0,
+       "hit": 119,
+       "n": 400,
+       "p": 0.2975,
+       "ci": [
+        0.25479754377222297,
+        0.34405493549336474
+       ]
+      },
+      {
+       "dur": 300.0,
+       "hit": 311,
+       "n": 400,
+       "p": 0.7775,
+       "ci": [
+        0.7342089507561101,
+        0.8155117258058623
+       ]
+      },
+      {
+       "dur": 400.0,
+       "hit": 400,
+       "n": 400,
+       "p": 1.0,
+       "ci": [
+        0.9904877055170676,
+        1.0
+       ]
+      },
+      {
+       "dur": 500.0,
+       "hit": 400,
+       "n": 400,
+       "p": 1.0,
+       "ci": [
+        0.9904877055170676,
+        1.0
+       ]
+      },
+      {
+       "dur": 700.0,
+       "hit": 400,
+       "n": 400,
+       "p": 1.0,
+       "ci": [
+        0.9904877055170676,
+        1.0
+       ]
+      }
+     ],
+     "d50": 271.09375,
+     "longest_ignored": 200.0,
+     "shortest_always": 400.0
+    }
+   },
+   "no_debounce": {
+    "water": {
+     "points": [
+      {
+       "dur": 20.0,
+       "hit": 78,
+       "n": 400,
+       "p": 0.195,
+       "ci": [
+        0.1591506410870991,
+        0.23665185854748982
+       ]
+      },
+      {
+       "dur": 40.0,
+       "hit": 146,
+       "n": 400,
+       "p": 0.365,
+       "ci": [
+        0.31931224133515945,
+        0.41325607817523247
+       ]
+      },
+      {
+       "dur": 60.0,
+       "hit": 219,
+       "n": 400,
+       "p": 0.5475,
+       "ci": [
+        0.4985011201672445,
+        0.5955952118568769
+       ]
+      },
+      {
+       "dur": 80.0,
+       "hit": 305,
+       "n": 400,
+       "p": 0.7625,
+       "ci": [
+        0.7184235569168601,
+        0.8015824884796002
+       ]
+      },
+      {
+       "dur": 100.0,
+       "hit": 368,
+       "n": 400,
+       "p": 0.92,
+       "ci": [
+        0.8892454228931701,
+        0.9427642497411666
+       ]
+      },
+      {
+       "dur": 150.0,
+       "hit": 400,
+       "n": 400,
+       "p": 1.0,
+       "ci": [
+        0.9904877055170676,
+        1.0
+       ]
+      },
+      {
+       "dur": 200.0,
+       "hit": 400,
+       "n": 400,
+       "p": 1.0,
+       "ci": [
+        0.9904877055170676,
+        1.0
+       ]
+      },
+      {
+       "dur": 250.0,
+       "hit": 400,
+       "n": 400,
+       "p": 1.0,
+       "ci": [
+        0.9904877055170676,
+        1.0
+       ]
+      },
+      {
+       "dur": 300.0,
+       "hit": 400,
+       "n": 400,
+       "p": 1.0,
+       "ci": [
+        0.9904877055170676,
+        1.0
+       ]
+      },
+      {
+       "dur": 400.0,
+       "hit": 400,
+       "n": 400,
+       "p": 1.0,
+       "ci": [
+        0.9904877055170676,
+        1.0
+       ]
+      },
+      {
+       "dur": 500.0,
+       "hit": 400,
+       "n": 400,
+       "p": 1.0,
+       "ci": [
+        0.9904877055170676,
+        1.0
+       ]
+      },
+      {
+       "dur": 700.0,
+       "hit": 400,
+       "n": 400,
+       "p": 1.0,
+       "ci": [
+        0.9904877055170676,
+        1.0
+       ]
+      }
+     ],
+     "d50": 54.79452054794521,
+     "longest_ignored": null,
+     "shortest_always": 150.0
+    },
+    "obstacle": {
+     "points": [
+      {
+       "dur": 20.0,
+       "hit": 73,
+       "n": 400,
+       "p": 0.1825,
+       "ci": [
+        0.147727347143596,
+        0.22331295985306618
+       ]
+      },
+      {
+       "dur": 40.0,
+       "hit": 132,
+       "n": 400,
+       "p": 0.33,
+       "ci": [
+        0.2857282756249688,
+        0.37750590449922844
+       ]
+      },
+      {
+       "dur": 60.0,
+       "hit": 225,
+       "n": 400,
+       "p": 0.5625,
+       "ci": [
+        0.5135188132600027,
+        0.6102921499296307
+       ]
+      },
+      {
+       "dur": 80.0,
+       "hit": 271,
+       "n": 400,
+       "p": 0.6775,
+       "ci": [
+        0.6301910932006967,
+        0.7214320422578622
+       ]
+      },
+      {
+       "dur": 100.0,
+       "hit": 371,
+       "n": 400,
+       "p": 0.9275,
+       "ci": [
+        0.8978175064777341,
+        0.9490494817393587
+       ]
+      },
+      {
+       "dur": 150.0,
+       "hit": 400,
+       "n": 400,
+       "p": 1.0,
+       "ci": [
+        0.9904877055170676,
+        1.0
+       ]
+      },
+      {
+       "dur": 200.0,
+       "hit": 400,
+       "n": 400,
+       "p": 1.0,
+       "ci": [
+        0.9904877055170676,
+        1.0
+       ]
+      },
+      {
+       "dur": 250.0,
+       "hit": 400,
+       "n": 400,
+       "p": 1.0,
+       "ci": [
+        0.9904877055170676,
+        1.0
+       ]
+      },
+      {
+       "dur": 300.0,
+       "hit": 400,
+       "n": 400,
+       "p": 1.0,
+       "ci": [
+        0.9904877055170676,
+        1.0
+       ]
+      },
+      {
+       "dur": 400.0,
+       "hit": 400,
+       "n": 400,
+       "p": 1.0,
+       "ci": [
+        0.9904877055170676,
+        1.0
+       ]
+      },
+      {
+       "dur": 500.0,
+       "hit": 400,
+       "n": 400,
+       "p": 1.0,
+       "ci": [
+        0.9904877055170676,
+        1.0
+       ]
+      },
+      {
+       "dur": 700.0,
+       "hit": 400,
+       "n": 400,
+       "p": 1.0,
+       "ci": [
+        0.9904877055170676,
+        1.0
+       ]
+      }
+     ],
+     "d50": 54.623655913978496,
+     "longest_ignored": null,
+     "shortest_always": 150.0
+    },
+    "drop": {
+     "points": [
+      {
+       "dur": 20.0,
+       "hit": 153,
+       "n": 400,
+       "p": 0.3825,
+       "ci": [
+        0.3362046821868924,
+        0.4310307070165968
+       ]
+      },
+      {
+       "dur": 40.0,
+       "hit": 293,
+       "n": 400,
+       "p": 0.7325,
+       "ci": [
+        0.6870591668796819,
+        0.7735176161857544
+       ]
+      },
+      {
+       "dur": 60.0,
+       "hit": 385,
+       "n": 400,
+       "p": 0.9625,
+       "ci": [
+        0.9390561573300114,
+        0.9771449702732762
+       ]
+      },
+      {
+       "dur": 80.0,
+       "hit": 400,
+       "n": 400,
+       "p": 1.0,
+       "ci": [
+        0.9904877055170676,
+        1.0
+       ]
+      },
+      {
+       "dur": 100.0,
+       "hit": 400,
+       "n": 400,
+       "p": 1.0,
+       "ci": [
+        0.9904877055170676,
+        1.0
+       ]
+      },
+      {
+       "dur": 150.0,
+       "hit": 400,
+       "n": 400,
+       "p": 1.0,
+       "ci": [
+        0.9904877055170676,
+        1.0
+       ]
+      },
+      {
+       "dur": 200.0,
+       "hit": 400,
+       "n": 400,
+       "p": 1.0,
+       "ci": [
+        0.9904877055170676,
+        1.0
+       ]
+      },
+      {
+       "dur": 250.0,
+       "hit": 400,
+       "n": 400,
+       "p": 1.0,
+       "ci": [
+        0.9904877055170676,
+        1.0
+       ]
+      },
+      {
+       "dur": 300.0,
+       "hit": 400,
+       "n": 400,
+       "p": 1.0,
+       "ci": [
+        0.9904877055170676,
+        1.0
+       ]
+      },
+      {
+       "dur": 400.0,
+       "hit": 400,
+       "n": 400,
+       "p": 1.0,
+       "ci": [
+        0.9904877055170676,
+        1.0
+       ]
+      },
+      {
+       "dur": 500.0,
+       "hit": 400,
+       "n": 400,
+       "p": 1.0,
+       "ci": [
+        0.9904877055170676,
+        1.0
+       ]
+      },
+      {
+       "dur": 700.0,
+       "hit": 400,
+       "n": 400,
+       "p": 1.0,
+       "ci": [
+        0.9904877055170676,
+        1.0
+       ]
+      }
+     ],
+     "d50": 26.714285714285715,
+     "longest_ignored": null,
+     "shortest_always": 80.0
+    },
+    "fire": {
+     "points": [
+      {
+       "dur": 20.0,
+       "hit": 63,
+       "n": 400,
+       "p": 0.1575,
+       "ci": [
+        0.12508112895211185,
+        0.196434792768697
+       ]
+      },
+      {
+       "dur": 40.0,
+       "hit": 145,
+       "n": 400,
+       "p": 0.3625,
+       "ci": [
+        0.3169043957267028,
+        0.4107114852561037
+       ]
+      },
+      {
+       "dur": 60.0,
+       "hit": 213,
+       "n": 400,
+       "p": 0.5325,
+       "ci": [
+        0.483527498375191,
+        0.5808542024834183
+       ]
+      },
+      {
+       "dur": 80.0,
+       "hit": 283,
+       "n": 400,
+       "p": 0.7075,
+       "ci": [
+        0.6611144236296065,
+        0.7499379741599765
+       ]
+      },
+      {
+       "dur": 100.0,
+       "hit": 365,
+       "n": 400,
+       "p": 0.9125,
+       "ci": [
+        0.8807392671025897,
+        0.936413089948991
+       ]
+      },
+      {
+       "dur": 150.0,
+       "hit": 400,
+       "n": 400,
+       "p": 1.0,
+       "ci": [
+        0.9904877055170676,
+        1.0
+       ]
+      },
+      {
+       "dur": 200.0,
+       "hit": 400,
+       "n": 400,
+       "p": 1.0,
+       "ci": [
+        0.9904877055170676,
+        1.0
+       ]
+      },
+      {
+       "dur": 250.0,
+       "hit": 400,
+       "n": 400,
+       "p": 1.0,
+       "ci": [
+        0.9904877055170676,
+        1.0
+       ]
+      },
+      {
+       "dur": 300.0,
+       "hit": 400,
+       "n": 400,
+       "p": 1.0,
+       "ci": [
+        0.9904877055170676,
+        1.0
+       ]
+      },
+      {
+       "dur": 400.0,
+       "hit": 400,
+       "n": 400,
+       "p": 1.0,
+       "ci": [
+        0.9904877055170676,
+        1.0
+       ]
+      },
+      {
+       "dur": 500.0,
+       "hit": 400,
+       "n": 400,
+       "p": 1.0,
+       "ci": [
+        0.9904877055170676,
+        1.0
+       ]
+      },
+      {
+       "dur": 700.0,
+       "hit": 400,
+       "n": 400,
+       "p": 1.0,
+       "ci": [
+        0.9904877055170676,
+        1.0
+       ]
+      }
+     ],
+     "d50": 56.1764705882353,
+     "longest_ignored": null,
+     "shortest_always": 150.0
+    }
+   }
+  },
+  "b": {
+   "0.002": {
+    "design_mean": 0.0,
+    "design_ci": [
+     0.0,
+     0.0
+    ],
+    "no_debounce_mean": 69.4,
+    "no_debounce_ci": [
+     64.2,
+     74.4
+    ],
+    "ratio": null,
+    "p": 0.001953125,
+    "seeds_pos": 10,
+    "design_seeds": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "no_debounce_seeds": [
+     76.0,
+     58.0,
+     60.0,
+     60.0,
+     74.0,
+     78.0,
+     72.0,
+     72.0,
+     62.0,
+     82.0
+    ],
+    "holm": 0.009765625
+   },
+   "0.005": {
+    "design_mean": 1.2,
+    "design_ci": [
+     0.6,
+     1.8
+    ],
+    "no_debounce_mean": 157.0,
+    "no_debounce_ci": [
+     151.2,
+     163.2
+    ],
+    "ratio": 130.83333333333334,
+    "p": 0.001953125,
+    "seeds_pos": 10,
+    "design_seeds": [
+     2.0,
+     2.0,
+     0.0,
+     0.0,
+     2.0,
+     2.0,
+     2.0,
+     2.0,
+     0.0,
+     0.0
+    ],
+    "no_debounce_seeds": [
+     148.0,
+     152.0,
+     150.0,
+     172.0,
+     150.0,
+     148.0,
+     168.0,
+     168.0,
+     166.0,
+     148.0
+    ],
+    "holm": 0.009765625
+   },
+   "0.01": {
+    "design_mean": 3.2,
+    "design_ci": [
+     1.6,
+     5.4
+    ],
+    "no_debounce_mean": 310.0,
+    "no_debounce_ci": [
+     296.0,
+     321.6
+    ],
+    "ratio": 96.875,
+    "p": 0.001953125,
+    "seeds_pos": 10,
+    "design_seeds": [
+     2.0,
+     4.0,
+     0.0,
+     2.0,
+     0.0,
+     12.0,
+     2.0,
+     4.0,
+     4.0,
+     2.0
+    ],
+    "no_debounce_seeds": [
+     310.0,
+     260.0,
+     298.0,
+     318.0,
+     318.0,
+     340.0,
+     332.0,
+     308.0,
+     312.0,
+     304.0
+    ],
+    "holm": 0.009765625
+   },
+   "0.02": {
+    "design_mean": 14.0,
+    "design_ci": [
+     10.0,
+     17.6
+    ],
+    "no_debounce_mean": 537.6,
+    "no_debounce_ci": [
+     522.4,
+     552.8
+    ],
+    "ratio": 38.4,
+    "p": 0.001953125,
+    "seeds_pos": 10,
+    "design_seeds": [
+     18.0,
+     18.0,
+     2.0,
+     4.0,
+     22.0,
+     18.0,
+     14.0,
+     12.0,
+     14.0,
+     18.0
+    ],
+    "no_debounce_seeds": [
+     500.0,
+     524.0,
+     568.0,
+     544.0,
+     564.0,
+     570.0,
+     520.0,
+     556.0,
+     510.0,
+     520.0
+    ],
+    "holm": 0.009765625
+   },
+   "0.05": {
+    "design_mean": 80.0,
+    "design_ci": [
+     74.4,
+     86.4
+    ],
+    "no_debounce_mean": 998.2,
+    "no_debounce_ci": [
+     985.0,
+     1012.8
+    ],
+    "ratio": 12.477500000000001,
+    "p": 0.001953125,
+    "seeds_pos": 10,
+    "design_seeds": [
+     82.0,
+     80.0,
+     88.0,
+     80.0,
+     66.0,
+     102.0,
+     72.0,
+     74.0,
+     72.0,
+     84.0
+    ],
+    "no_debounce_seeds": [
+     1042.0,
+     982.0,
+     986.0,
+     982.0,
+     960.0,
+     1002.0,
+     998.0,
+     1030.0,
+     1004.0,
+     996.0
+    ],
+    "holm": 0.009765625
+   }
+  },
+  "c": {
+   "design|40|0.6|0": {
+    "n": 400,
+    "warned": 400,
+    "warned_frac": 1.0,
+    "warned_ci": [
+     0.9904877055170676,
+     1.0
+    ],
+    "dist_mean": 30.52625,
+    "dist_sd": 1.8530237938167786,
+    "dist_p5": 27.5485,
+    "lat_median": 159.8,
+    "time_left_median": 0.4568333333333333,
+    "time_left_p5": 0.4091416666666667
+   },
+   "design|40|0.6|0.1": {
+    "n": 400,
+    "warned": 396,
+    "warned_frac": 0.99,
+    "warned_ci": [
+     0.9745734351746728,
+     0.9961045162320533
+    ],
+    "dist_mean": 28.301792929292926,
+    "dist_sd": 4.958037389123834,
+    "dist_p5": 16.162499999999998,
+    "lat_median": 175.05,
+    "time_left_median": 0.44099999999999995,
+    "time_left_p5": 0.210825
+   },
+   "design|40|0.6|0.3": {
+    "n": 400,
+    "warned": 357,
+    "warned_frac": 0.8925,
+    "warned_ci": [
+     0.8583265691194325,
+     0.9192062797114654
+    ],
+    "dist_mean": 24.3743137254902,
+    "dist_sd": 7.944906352971042,
+    "dist_p5": 8.078,
+    "lat_median": 204.1,
+    "time_left_median": 0.3875833333333333,
+    "time_left_p5": 0.0
+   },
+   "design|40|1|0": {
+    "n": 400,
+    "warned": 400,
+    "warned_frac": 1.0,
+    "warned_ci": [
+     0.9904877055170676,
+     1.0
+    ],
+    "dist_mean": 24.178775,
+    "dist_sd": 3.1232653129236847,
+    "dist_p5": 19.1295,
+    "lat_median": 160.0,
+    "time_left_median": 0.21,
+    "time_left_p5": 0.161295
+   },
+   "design|40|1|0.1": {
+    "n": 400,
+    "warned": 372,
+    "warned_frac": 0.93,
+    "warned_ci": [
+     0.9006910533061235,
+     0.9511283734385546
+    ],
+    "dist_mean": 22.6819623655914,
+    "dist_sd": 5.467623960383956,
+    "dist_p5": 8.263,
+    "lat_median": 163.6,
+    "time_left_median": 0.1995,
+    "time_left_p5": 0.0
+   },
+   "design|40|1|0.3": {
+    "n": 400,
+    "warned": 293,
+    "warned_frac": 0.7325,
+    "warned_ci": [
+     0.6870591668796819,
+     0.7735176161857544
+    ],
+    "dist_mean": 19.05849829351536,
+    "dist_sd": 7.496199708246955,
+    "dist_p5": 5.116,
+    "lat_median": 192.9,
+    "time_left_median": 0.1265,
+    "time_left_p5": 0.0
+   },
+   "design|40|1.4|0": {
+    "n": 400,
+    "warned": 400,
+    "warned_frac": 1.0,
+    "warned_ci": [
+     0.9904877055170676,
+     1.0
+    ],
+    "dist_mean": 18.216775,
+    "dist_sd": 4.469417981360131,
+    "dist_p5": 10.8585,
+    "lat_median": 147.4,
+    "time_left_median": 0.11685714285714285,
+    "time_left_p5": 0.05613214285714285
+   },
+   "design|40|1.4|0.1": {
+    "n": 400,
+    "warned": 334,
+    "warned_frac": 0.835,
+    "warned_ci": [
+     0.7954717948278422,
+     0.8681549678685929
+    ],
+    "dist_mean": 17.064640718562874,
+    "dist_sd": 5.275798249348292,
+    "dist_p5": 6.094000000000002,
+    "lat_median": 157.7,
+    "time_left_median": 0.08782142857142858,
+    "time_left_p5": 0.0
+   },
+   "design|40|1.4|0.3": {
+    "n": 400,
+    "warned": 218,
+    "warned_frac": 0.545,
+    "warned_ci": [
+     0.49600246606346426,
+     0.5931414274330719
+    ],
+    "dist_mean": 16.279633027522934,
+    "dist_sd": 5.3576412422239335,
+    "dist_p5": 6.532500000000001,
+    "lat_median": 161.65,
+    "time_left_median": 0.033,
+    "time_left_p5": 0.0
+   },
+   "design|80|0.6|0": {
+    "n": 400,
+    "warned": 400,
+    "warned_frac": 1.0,
+    "warned_ci": [
+     0.9904877055170676,
+     1.0
+    ],
+    "dist_mean": 69.85324999999999,
+    "dist_sd": 1.863844609757827,
+    "dist_p5": 67.13,
+    "lat_median": 167.0,
+    "time_left_median": 1.1163333333333334,
+    "time_left_p5": 1.0688333333333333
+   },
+   "design|80|0.6|0.1": {
+    "n": 400,
+    "warned": 400,
+    "warned_frac": 1.0,
+    "warned_ci": [
+     0.9904877055170676,
+     1.0
+    ],
+    "dist_mean": 68.2473,
+    "dist_sd": 4.9462064864415325,
+    "dist_p5": 57.041,
+    "lat_median": 174.5,
+    "time_left_median": 1.1088333333333336,
+    "time_left_p5": 0.9006833333333333
+   },
+   "design|80|0.6|0.3": {
+    "n": 400,
+    "warned": 400,
+    "warned_frac": 1.0,
+    "warned_ci": [
+     0.9904877055170676,
+     1.0
+    ],
+    "dist_mean": 60.337675,
+    "dist_sd": 12.713763183262271,
+    "dist_p5": 34.691500000000005,
+    "lat_median": 241.85,
+    "time_left_median": 1.0415,
+    "time_left_p5": 0.5281916666666667
+   },
+   "design|80|1|0": {
+    "n": 400,
+    "warned": 400,
+    "warned_frac": 1.0,
+    "warned_ci": [
+     0.9904877055170676,
+     1.0
+    ],
+    "dist_mean": 62.702349999999996,
+    "dist_sd": 3.0552608767603884,
+    "dist_p5": 58.29,
+    "lat_median": 171.6,
+    "time_left_median": 0.5984,
+    "time_left_p5": 0.5529
+   },
+   "design|80|1|0.1": {
+    "n": 400,
+    "warned": 400,
+    "warned_frac": 1.0,
+    "warned_ci": [
+     0.9904877055170676,
+     1.0
+    ],
+    "dist_mean": 59.822449999999996,
+    "dist_sd": 8.567166968851515,
+    "dist_p5": 40.713,
+    "lat_median": 183.2,
+    "time_left_median": 0.5868,
+    "time_left_p5": 0.37712999999999997
+   },
+   "design|80|1|0.3": {
+    "n": 400,
+    "warned": 377,
+    "warned_frac": 0.9425,
+    "warned_ci": [
+     0.9151991620197034,
+     0.9613824573629014
+    ],
+    "dist_mean": 52.12750663129973,
+    "dist_sd": 14.62389439867505,
+    "dist_p5": 23.137999999999998,
+    "lat_median": 219.2,
+    "time_left_median": 0.5438000000000001,
+    "time_left_p5": 0.0
+   },
+   "design|80|1.4|0": {
+    "n": 400,
+    "warned": 400,
+    "warned_frac": 1.0,
+    "warned_ci": [
+     0.9904877055170676,
+     1.0
+    ],
+    "dist_mean": 56.12545,
+    "dist_sd": 4.791416646588252,
+    "dist_p5": 49.739000000000004,
+    "lat_median": 176.25,
+    "time_left_median": 0.37375,
+    "time_left_p5": 0.33385
+   },
+   "design|80|1.4|0.1": {
+    "n": 400,
+    "warned": 398,
+    "warned_frac": 0.995,
+    "warned_ci": [
+     0.981955081404273,
+     0.9986277470576237
+    ],
+    "dist_mean": 51.458140703517586,
+    "dist_sd": 11.609710304762357,
+    "dist_p5": 23.569,
+    "lat_median": 183.4,
+    "time_left_median": 0.36657142857142855,
+    "time_left_p5": 0.14330714285714286
+   },
+   "design|80|1.4|0.3": {
+    "n": 400,
+    "warned": 359,
+    "warned_frac": 0.8975,
+    "warned_ci": [
+     0.8638965786906025,
+     0.923541147195466
+    ],
+    "dist_mean": 43.21724233983287,
+    "dist_sd": 17.617672562178765,
+    "dist_p5": 8.056000000000001,
+    "lat_median": 210.7,
+    "time_left_median": 0.32885714285714285,
+    "time_left_p5": 0.0
+   },
+   "design|120|0.6|0": {
+    "n": 400,
+    "warned": 400,
+    "warned_frac": 1.0,
+    "warned_ci": [
+     0.9904877055170676,
+     1.0
+    ],
+    "dist_mean": 110.60622500000001,
+    "dist_sd": 1.6951141641342689,
+    "dist_p5": 108.079,
+    "lat_median": 154.55,
+    "time_left_median": 1.7954166666666667,
+    "time_left_p5": 1.7513166666666669
+   },
+   "design|120|0.6|0.1": {
+    "n": 400,
+    "warned": 400,
+    "warned_frac": 1.0,
+    "warned_ci": [
+     0.9904877055170676,
+     1.0
+    ],
+    "dist_mean": 108.23314999999998,
+    "dist_sd": 5.446338916785406,
+    "dist_p5": 96.2635,
+    "lat_median": 170.3,
+    "time_left_median": 1.77975,
+    "time_left_p5": 1.5543916666666666
+   },
+   "design|120|0.6|0.3": {
+    "n": 400,
+    "warned": 400,
+    "warned_frac": 1.0,
+    "warned_ci": [
+     0.9904877055170676,
+     1.0
+    ],
+    "dist_mean": 102.06622499999999,
+    "dist_sd": 11.121660930544953,
+    "dist_p5": 79.07100000000001,
+    "lat_median": 222.0,
+    "time_left_median": 1.728,
+    "time_left_p5": 1.2678500000000001
+   },
+   "design|120|1|0": {
+    "n": 400,
+    "warned": 400,
+    "warned_frac": 1.0,
+    "warned_ci": [
+     0.9904877055170676,
+     1.0
+    ],
+    "dist_mean": 103.978825,
+    "dist_sd": 2.4814085395648906,
+    "dist_p5": 100.2195,
+    "lat_median": 161.2,
+    "time_left_median": 1.0088,
+    "time_left_p5": 0.9721949999999999
+   },
+   "design|120|1|0.1": {
+    "n": 400,
+    "warned": 400,
+    "warned_frac": 1.0,
+    "warned_ci": [
+     0.9904877055170676,
+     1.0
+    ],
+    "dist_mean": 99.795725,
+    "dist_sd": 9.835308674168058,
+    "dist_p5": 80.8065,
+    "lat_median": 175.39999999999998,
+    "time_left_median": 0.9945999999999999,
+    "time_left_p5": 0.778065
+   },
+   "design|120|1|0.3": {
+    "n": 400,
+    "warned": 393,
+    "warned_frac": 0.9825,
+    "warned_ci": [
+     0.9643229268844564,
+     0.9914977089395138
+    ],
+    "dist_mean": 89.64178117048347,
+    "dist_sd": 19.40751642426495,
+    "dist_p5": 49.852000000000004,
+    "lat_median": 212.8,
+    "time_left_median": 0.95265,
+    "time_left_p5": 0.3918700000000001
+   },
+   "design|120|1.4|0": {
+    "n": 400,
+    "warned": 400,
+    "warned_frac": 1.0,
+    "warned_ci": [
+     0.9904877055170676,
+     1.0
+    ],
+    "dist_mean": 97.70057499999999,
+    "dist_sd": 4.108944814437795,
+    "dist_p5": 91.5895,
+    "lat_median": 161.85000000000002,
+    "time_left_median": 0.6738571428571429,
+    "time_left_p5": 0.6327821428571428
+   },
+   "design|120|1.4|0.1": {
+    "n": 400,
+    "warned": 400,
+    "warned_frac": 1.0,
+    "warned_ci": [
+     0.9904877055170676,
+     1.0
+    ],
+    "dist_mean": 93.01645,
+    "dist_sd": 12.030504915372296,
+    "dist_p5": 65.0955,
+    "lat_median": 170.3,
+    "time_left_median": 0.6653928571428571,
+    "time_left_p5": 0.4435392857142857
+   },
+   "design|120|1.4|0.3": {
+    "n": 400,
+    "warned": 383,
+    "warned_frac": 0.9575,
+    "warned_ci": [
+     0.9329979454424755,
+     0.9732983051056412
+    ],
+    "dist_mean": 79.68140992167103,
+    "dist_sd": 24.43680438351384,
+    "dist_p5": 24.791000000000004,
+    "lat_median": 204.0,
+    "time_left_median": 0.6097857142857143,
+    "time_left_p5": 0.028035714285714334
+   },
+   "no_debounce|40|0.6|0": {
+    "n": 400,
+    "warned": 400,
+    "warned_frac": 1.0,
+    "warned_ci": [
+     0.9904877055170676,
+     1.0
+    ],
+    "dist_mean": 36.818775,
+    "dist_sd": 1.9347465881287114,
+    "dist_p5": 33.69,
+    "lat_median": 54.15,
+    "time_left_median": 0.5625833333333334,
+    "time_left_p5": 0.5115
+   },
+   "no_debounce|40|0.6|0.1": {
+    "n": 400,
+    "warned": 400,
+    "warned_frac": 1.0,
+    "warned_ci": [
+     0.9904877055170676,
+     1.0
+    ],
+    "dist_mean": 36.052225,
+    "dist_sd": 2.721880486507826,
+    "dist_p5": 30.931500000000003,
+    "lat_median": 62.15,
+    "time_left_median": 0.5545,
+    "time_left_p5": 0.465525
+   },
+   "no_debounce|40|0.6|0.3": {
+    "n": 400,
+    "warned": 399,
+    "warned_frac": 0.9975,
+    "warned_ci": [
+     0.9859767147714087,
+     0.9995585522180739
+    ],
+    "dist_mean": 33.86664160401003,
+    "dist_sd": 5.102033464880177,
+    "dist_p5": 23.415000000000003,
+    "lat_median": 75.0,
+    "time_left_median": 0.5411666666666666,
+    "time_left_p5": 0.33645
+   },
+   "no_debounce|40|1|0": {
+    "n": 400,
+    "warned": 400,
+    "warned_frac": 1.0,
+    "warned_ci": [
+     0.9904877055170676,
+     1.0
+    ],
+    "dist_mean": 34.6033,
+    "dist_sd": 3.1376857378446434,
+    "dist_p5": 29.647499999999997,
+    "lat_median": 55.45,
+    "time_left_median": 0.31455,
+    "time_left_p5": 0.26647499999999996
+   },
+   "no_debounce|40|1|0.1": {
+    "n": 400,
+    "warned": 400,
+    "warned_frac": 1.0,
+    "warned_ci": [
+     0.9904877055170676,
+     1.0
+    ],
+    "dist_mean": 33.555775,
+    "dist_sd": 4.824187378100333,
+    "dist_p5": 23.774,
+    "lat_median": 55.05,
+    "time_left_median": 0.31494999999999995,
+    "time_left_p5": 0.20774
+   },
+   "no_debounce|40|1|0.3": {
+    "n": 400,
+    "warned": 394,
+    "warned_frac": 0.985,
+    "warned_ci": [
+     0.9676653662306245,
+     0.993107708120931
+    ],
+    "dist_mean": 30.74972081218274,
+    "dist_sd": 6.90457687738344,
+    "dist_p5": 17.785000000000004,
+    "lat_median": 75.2,
+    "time_left_median": 0.29174999999999995,
+    "time_left_p5": 0.11734000000000001
+   },
+   "no_debounce|40|1.4|0": {
+    "n": 400,
+    "warned": 400,
+    "warned_frac": 1.0,
+    "warned_ci": [
+     0.9904877055170676,
+     1.0
+    ],
+    "dist_mean": 33.08195,
+    "dist_sd": 4.331345470111295,
+    "dist_p5": 25.3485,
+    "lat_median": 40.400000000000006,
+    "time_left_median": 0.22385714285714287,
+    "time_left_p5": 0.15963214285714286
+   },
+   "no_debounce|40|1.4|0.1": {
+    "n": 400,
+    "warned": 399,
+    "warned_frac": 0.9975,
+    "warned_ci": [
+     0.9859767147714087,
+     0.9995585522180739
+    ],
+    "dist_mean": 30.8893984962406,
+    "dist_sd": 6.137856920536895,
+    "dist_p5": 18.896000000000004,
+    "lat_median": 55.0,
+    "time_left_median": 0.20907142857142857,
+    "time_left_p5": 0.10605357142857144
+   },
+   "no_debounce|40|1.4|0.3": {
+    "n": 400,
+    "warned": 377,
+    "warned_frac": 0.9425,
+    "warned_ci": [
+     0.9151991620197034,
+     0.9613824573629014
+    ],
+    "dist_mean": 28.197851458885943,
+    "dist_sd": 8.294188422919877,
+    "dist_p5": 11.042,
+    "lat_median": 75.7,
+    "time_left_median": 0.1847857142857143,
+    "time_left_p5": 0.0
+   },
+   "no_debounce|80|0.6|0": {
+    "n": 400,
+    "warned": 400,
+    "warned_frac": 1.0,
+    "warned_ci": [
+     0.9904877055170676,
+     1.0
+    ],
+    "dist_mean": 76.23689999999999,
+    "dist_sd": 1.7593278478414633,
+    "dist_p5": 73.6595,
+    "lat_median": 63.0,
+    "time_left_median": 1.2203333333333333,
+    "time_left_p5": 1.1776583333333333
+   },
+   "no_debounce|80|0.6|0.1": {
+    "n": 400,
+    "warned": 400,
+    "warned_frac": 1.0,
+    "warned_ci": [
+     0.9904877055170676,
+     1.0
+    ],
+    "dist_mean": 75.95555,
+    "dist_sd": 2.9582342829265067,
+    "dist_p5": 69.86250000000001,
+    "lat_median": 58.5,
+    "time_left_median": 1.2248333333333332,
+    "time_left_p5": 1.1143750000000001
+   },
+   "no_debounce|80|0.6|0.3": {
+    "n": 400,
+    "warned": 400,
+    "warned_frac": 1.0,
+    "warned_ci": [
+     0.9904877055170676,
+     1.0
+    ],
+    "dist_mean": 73.60632500000001,
+    "dist_sd": 5.437434134708966,
+    "dist_p5": 62.6865,
+    "lat_median": 79.8,
+    "time_left_median": 1.2034999999999998,
+    "time_left_p5": 0.994775
+   },
+   "no_debounce|80|1|0": {
+    "n": 400,
+    "warned": 400,
+    "warned_frac": 1.0,
+    "warned_ci": [
+     0.9904877055170676,
+     1.0
+    ],
+    "dist_mean": 73.63665,
+    "dist_sd": 2.968837105990284,
+    "dist_p5": 69.04,
+    "lat_median": 61.25,
+    "time_left_median": 0.70875,
+    "time_left_p5": 0.6604000000000001
+   },
+   "no_debounce|80|1|0.1": {
+    "n": 400,
+    "warned": 400,
+    "warned_frac": 1.0,
+    "warned_ci": [
+     0.9904877055170676,
+     1.0
+    ],
+    "dist_mean": 72.080175,
+    "dist_sd": 5.182821269361926,
+    "dist_p5": 60.363499999999995,
+    "lat_median": 78.85,
+    "time_left_median": 0.69115,
+    "time_left_p5": 0.573635
+   },
+   "no_debounce|80|1|0.3": {
+    "n": 400,
+    "warned": 400,
+    "warned_frac": 1.0,
+    "warned_ci": [
+     0.9904877055170676,
+     1.0
+    ],
+    "dist_mean": 68.8633,
+    "dist_sd": 8.900490206994895,
+    "dist_p5": 51.432500000000005,
+    "lat_median": 88.65,
+    "time_left_median": 0.68135,
+    "time_left_p5": 0.48432500000000006
+   },
+   "no_debounce|80|1.4|0": {
+    "n": 400,
+    "warned": 400,
+    "warned_frac": 1.0,
+    "warned_ci": [
+     0.9904877055170676,
+     1.0
+    ],
+    "dist_mean": 71.212875,
+    "dist_sd": 4.729500705855929,
+    "dist_p5": 64.5795,
+    "lat_median": 61.95,
+    "time_left_median": 0.48807142857142854,
+    "time_left_p5": 0.4398535714285714
+   },
+   "no_debounce|80|1.4|0.1": {
+    "n": 400,
+    "warned": 400,
+    "warned_frac": 1.0,
+    "warned_ci": [
+     0.9904877055170676,
+     1.0
+    ],
+    "dist_mean": 69.62155000000001,
+    "dist_sd": 6.969257994218245,
+    "dist_p5": 55.889,
+    "lat_median": 68.55000000000001,
+    "time_left_median": 0.48146428571428573,
+    "time_left_p5": 0.3777785714285714
+   },
+   "no_debounce|80|1.4|0.3": {
+    "n": 400,
+    "warned": 399,
+    "warned_frac": 0.9975,
+    "warned_ci": [
+     0.9859767147714087,
+     0.9995585522180739
+    ],
+    "dist_mean": 66.13809523809523,
+    "dist_sd": 11.411774307493918,
+    "dist_p5": 45.691,
+    "lat_median": 82.5,
+    "time_left_median": 0.4670714285714286,
+    "time_left_p5": 0.2942857142857143
+   },
+   "no_debounce|120|0.6|0": {
+    "n": 400,
+    "warned": 400,
+    "warned_frac": 1.0,
+    "warned_ci": [
+     0.9904877055170676,
+     1.0
+    ],
+    "dist_mean": 116.53892499999998,
+    "dist_sd": 1.6850122432863992,
+    "dist_p5": 114.0445,
+    "lat_median": 57.25,
+    "time_left_median": 1.89275,
+    "time_left_p5": 1.8507416666666667
+   },
+   "no_debounce|120|0.6|0.1": {
+    "n": 400,
+    "warned": 400,
+    "warned_frac": 1.0,
+    "warned_ci": [
+     0.9904877055170676,
+     1.0
+    ],
+    "dist_mean": 115.69587500000002,
+    "dist_sd": 2.986371421985237,
+    "dist_p5": 109.918,
+    "lat_median": 66.85,
+    "time_left_median": 1.8830833333333334,
+    "time_left_p5": 1.7819666666666667
+   },
+   "no_debounce|120|0.6|0.3": {
+    "n": 400,
+    "warned": 400,
+    "warned_frac": 1.0,
+    "warned_ci": [
+     0.9904877055170676,
+     1.0
+    ],
+    "dist_mean": 113.592325,
+    "dist_sd": 5.688473448105344,
+    "dist_p5": 103.911,
+    "lat_median": 80.94999999999999,
+    "time_left_median": 1.8690000000000002,
+    "time_left_p5": 1.68185
+   },
+   "no_debounce|120|1|0": {
+    "n": 400,
+    "warned": 400,
+    "warned_frac": 1.0,
+    "warned_ci": [
+     0.9904877055170676,
+     1.0
+    ],
+    "dist_mean": 114.057675,
+    "dist_sd": 2.5623802069927035,
+    "dist_p5": 110.11850000000001,
+    "lat_median": 58.95,
+    "time_left_median": 1.11105,
+    "time_left_p5": 1.071185
+   },
+   "no_debounce|120|1|0.1": {
+    "n": 400,
+    "warned": 400,
+    "warned_frac": 1.0,
+    "warned_ci": [
+     0.9904877055170676,
+     1.0
+    ],
+    "dist_mean": 112.617425,
+    "dist_sd": 4.734633460404931,
+    "dist_p5": 101.70349999999999,
+    "lat_median": 67.9,
+    "time_left_median": 1.1021,
+    "time_left_p5": 0.987035
+   },
+   "no_debounce|120|1|0.3": {
+    "n": 400,
+    "warned": 400,
+    "warned_frac": 1.0,
+    "warned_ci": [
+     0.9904877055170676,
+     1.0
+    ],
+    "dist_mean": 109.839825,
+    "dist_sd": 8.645489920141783,
+    "dist_p5": 90.9535,
+    "lat_median": 81.3,
+    "time_left_median": 1.0887,
+    "time_left_p5": 0.8795350000000001
+   },
+   "no_debounce|120|1.4|0": {
+    "n": 400,
+    "warned": 400,
+    "warned_frac": 1.0,
+    "warned_ci": [
+     0.9904877055170676,
+     1.0
+    ],
+    "dist_mean": 111.568375,
+    "dist_sd": 4.1762992346836265,
+    "dist_p5": 105.3095,
+    "lat_median": 63.15,
+    "time_left_median": 0.7725357142857143,
+    "time_left_p5": 0.7307821428571428
+   },
+   "no_debounce|120|1.4|0.1": {
+    "n": 400,
+    "warned": 400,
+    "warned_frac": 1.0,
+    "warned_ci": [
+     0.9904877055170676,
+     1.0
+    ],
+    "dist_mean": 109.95084999999999,
+    "dist_sd": 6.649820000767428,
+    "dist_p5": 96.01950000000001,
+    "lat_median": 68.35,
+    "time_left_median": 0.7673214285714287,
+    "time_left_p5": 0.6644249999999999
+   },
+   "no_debounce|120|1.4|0.3": {
+    "n": 400,
+    "warned": 400,
+    "warned_frac": 1.0,
+    "warned_ci": [
+     0.9904877055170676,
+     1.0
+    ],
+    "dist_mean": 104.60855,
+    "dist_sd": 11.366199281764418,
+    "dist_p5": 80.79849999999999,
+    "lat_median": 86.69999999999999,
+    "time_left_median": 0.7490357142857142,
+    "time_left_p5": 0.5557035714285714
+   }
+  }
+ },
+ "e4": {
+  "cells": {
+   "design|30": {
+    "seeds": 10,
+    "raised": 1273,
+    "delivered": 1273,
+    "ratio_mean": 1.0,
+    "ratio_ci": [
+     1.0,
+     1.0
+    ],
+    "ratio_min": 1.0,
+    "sos_raised": 131,
+    "sos_delivered": 131,
+    "sos_ci": [
+     0.9715112924973787,
+     1.0
+    ],
+    "dup_rows": 0,
+    "delay_median": 0.19,
+    "delay_p95": 3.25,
+    "delay_max": 133.83,
+    "queue_refusals": 0,
+    "buffer_max": 4,
+    "loss": 0.0
+   },
+   "design|120": {
+    "seeds": 10,
+    "raised": 1309,
+    "delivered": 1309,
+    "ratio_mean": 1.0,
+    "ratio_ci": [
+     1.0,
+     1.0
+    ],
+    "ratio_min": 1.0,
+    "sos_raised": 109,
+    "sos_delivered": 109,
+    "sos_ci": [
+     0.9659570257299043,
+     0.9999999999999999
+    ],
+    "dup_rows": 0,
+    "delay_median": 0.195,
+    "delay_p95": 124.82499999999999,
+    "delay_max": 660.61,
+    "queue_refusals": 0,
+    "buffer_max": 6,
+    "loss": 0.0
+   },
+   "design|600": {
+    "seeds": 10,
+    "raised": 1247,
+    "delivered": 1247,
+    "ratio_mean": 1.0,
+    "ratio_ci": [
+     1.0,
+     1.0
+    ],
+    "ratio_min": 1.0,
+    "sos_raised": 110,
+    "sos_delivered": 110,
+    "sos_ci": [
+     0.9662560641874632,
+     1.0
+    ],
+    "dup_rows": 0,
+    "delay_median": 71.995,
+    "delay_p95": 1320.375,
+    "delay_max": 2884.28,
+    "queue_refusals": 0,
+    "buffer_max": 17,
+    "loss": 0.0
+   },
+   "design|1800": {
+    "seeds": 10,
+    "raised": 1263,
+    "delivered": 1204,
+    "ratio_mean": 0.9530092410270932,
+    "ratio_ci": [
+     0.9060191310073806,
+     0.9834015129816521
+    ],
+    "ratio_min": 0.76,
+    "sos_raised": 103,
+    "sos_delivered": 103,
+    "sos_ci": [
+     0.9640452412245328,
+     1.0
+    ],
+    "dup_rows": 0,
+    "delay_median": 610.7,
+    "delay_p95": 3329.3900000000003,
+    "delay_max": 7033.49,
+    "queue_refusals": 0,
+    "buffer_max": 24,
+    "loss": 0.0
+   },
+   "design|7200": {
+    "seeds": 10,
+    "raised": 1280,
+    "delivered": 786,
+    "ratio_mean": 0.6177481533118243,
+    "ratio_ci": [
+     0.519235571247572,
+     0.7189277101292884
+    ],
+    "ratio_min": 0.39669421487603307,
+    "sos_raised": 120,
+    "sos_delivered": 120,
+    "sos_ci": [
+     0.9689808331071251,
+     0.9999999999999999
+    ],
+    "dup_rows": 0,
+    "delay_median": 1367.4699999999998,
+    "delay_p95": 4803.57,
+    "delay_max": 17593.81,
+    "queue_refusals": 0,
+    "buffer_max": 24,
+    "loss": 0.0
+   },
+   "design_loss|120": {
+    "seeds": 10,
+    "raised": 1309,
+    "delivered": 1309,
+    "ratio_mean": 1.0,
+    "ratio_ci": [
+     1.0,
+     1.0
+    ],
+    "ratio_min": 1.0,
+    "sos_raised": 109,
+    "sos_delivered": 109,
+    "sos_ci": [
+     0.9659570257299043,
+     0.9999999999999999
+    ],
+    "dup_rows": 0,
+    "delay_median": 0.22,
+    "delay_p95": 124.795,
+    "delay_max": 660.84,
+    "queue_refusals": 0,
+    "buffer_max": 6,
+    "loss": 0.05
+   },
+   "no_dedupe_loss|120": {
+    "seeds": 10,
+    "raised": 1309,
+    "delivered": 1309,
+    "ratio_mean": 1.0,
+    "ratio_ci": [
+     1.0,
+     1.0
+    ],
+    "ratio_min": 1.0,
+    "sos_raised": 109,
+    "sos_delivered": 109,
+    "sos_ci": [
+     0.9659570257299043,
+     0.9999999999999999
+    ],
+    "dup_rows": 55,
+    "delay_median": 0.22,
+    "delay_p95": 124.795,
+    "delay_max": 660.84,
+    "queue_refusals": 0,
+    "buffer_max": 6,
+    "loss": 0.05
+   },
+   "no_store|30": {
+    "seeds": 10,
+    "raised": 1273,
+    "delivered": 1228,
+    "ratio_mean": 0.9642881624183335,
+    "ratio_ci": [
+     0.9544268660632298,
+     0.9744351730591518
+    ],
+    "ratio_min": 0.9401709401709402,
+    "sos_raised": 131,
+    "sos_delivered": 126,
+    "sos_ci": [
+     0.913761458496494,
+     0.9835886666346726
+    ],
+    "dup_rows": 0,
+    "delay_median": 0.185,
+    "delay_p95": 0.495,
+    "delay_max": 11.07,
+    "queue_refusals": 0,
+    "buffer_max": 1,
+    "loss": 0.0
+   },
+   "no_store|120": {
+    "seeds": 10,
+    "raised": 1309,
+    "delivered": 1117,
+    "ratio_mean": 0.855161621893488,
+    "ratio_ci": [
+     0.8271765922909461,
+     0.8864780214906529
+    ],
+    "ratio_min": 0.7733333333333333,
+    "sos_raised": 109,
+    "sos_delivered": 90,
+    "sos_ci": [
+     0.7437300760682272,
+     0.8854712893154723
+    ],
+    "dup_rows": 0,
+    "delay_median": 0.18,
+    "delay_p95": 0.46499999999999997,
+    "delay_max": 10.06,
+    "queue_refusals": 0,
+    "buffer_max": 1,
+    "loss": 0.0
+   },
+   "no_store|600": {
+    "seeds": 10,
+    "raised": 1247,
+    "delivered": 559,
+    "ratio_mean": 0.44889818328264947,
+    "ratio_ci": [
+     0.4031660779946399,
+     0.5000524833050622
+    ],
+    "ratio_min": 0.3284671532846715,
+    "sos_raised": 110,
+    "sos_delivered": 51,
+    "sos_ci": [
+     0.37325081011112515,
+     0.5564760215843321
+    ],
+    "dup_rows": 0,
+    "delay_median": 0.18,
+    "delay_p95": 0.575,
+    "delay_max": 10.59,
+    "queue_refusals": 0,
+    "buffer_max": 2,
+    "loss": 0.0
+   },
+   "no_store|1800": {
+    "seeds": 10,
+    "raised": 1263,
+    "delivered": 328,
+    "ratio_mean": 0.2592968303411012,
+    "ratio_ci": [
+     0.22419825667573728,
+     0.2930136774655217
+    ],
+    "ratio_min": 0.152,
+    "sos_raised": 103,
+    "sos_delivered": 27,
+    "sos_ci": [
+     0.18685786451512099,
+     0.35451867121301395
+    ],
+    "dup_rows": 0,
+    "delay_median": 0.2,
+    "delay_p95": 0.5549999999999999,
+    "delay_max": 10.71,
+    "queue_refusals": 0,
+    "buffer_max": 2,
+    "loss": 0.0
+   },
+   "no_store|7200": {
+    "seeds": 10,
+    "raised": 1280,
+    "delivered": 144,
+    "ratio_mean": 0.11412124613405646,
+    "ratio_ci": [
+     0.07382523723109567,
+     0.15886703333782684
+    ],
+    "ratio_min": 0.024793388429752067,
+    "sos_raised": 120,
+    "sos_delivered": 16,
+    "sos_ci": [
+     0.08376608931872784,
+     0.20564796640271357
+    ],
+    "dup_rows": 0,
+    "delay_median": 0.21000000000000002,
+    "delay_p95": 5.915,
+    "delay_max": 9.48,
+    "queue_refusals": 0,
+    "buffer_max": 2,
+    "loss": 0.0
+   },
+   "plain_fifo|30": {
+    "seeds": 10,
+    "raised": 1273,
+    "delivered": 1273,
+    "ratio_mean": 1.0,
+    "ratio_ci": [
+     1.0,
+     1.0
+    ],
+    "ratio_min": 1.0,
+    "sos_raised": 131,
+    "sos_delivered": 131,
+    "sos_ci": [
+     0.9715112924973787,
+     1.0
+    ],
+    "dup_rows": 0,
+    "delay_median": 0.19,
+    "delay_p95": 3.25,
+    "delay_max": 133.83,
+    "queue_refusals": 0,
+    "buffer_max": 4,
+    "loss": 0.0
+   },
+   "plain_fifo|120": {
+    "seeds": 10,
+    "raised": 1309,
+    "delivered": 1309,
+    "ratio_mean": 1.0,
+    "ratio_ci": [
+     1.0,
+     1.0
+    ],
+    "ratio_min": 1.0,
+    "sos_raised": 109,
+    "sos_delivered": 109,
+    "sos_ci": [
+     0.9659570257299043,
+     0.9999999999999999
+    ],
+    "dup_rows": 0,
+    "delay_median": 0.195,
+    "delay_p95": 124.82499999999999,
+    "delay_max": 660.61,
+    "queue_refusals": 0,
+    "buffer_max": 6,
+    "loss": 0.0
+   },
+   "plain_fifo|600": {
+    "seeds": 10,
+    "raised": 1247,
+    "delivered": 1247,
+    "ratio_mean": 1.0,
+    "ratio_ci": [
+     1.0,
+     1.0
+    ],
+    "ratio_min": 1.0,
+    "sos_raised": 110,
+    "sos_delivered": 110,
+    "sos_ci": [
+     0.9662560641874632,
+     1.0
+    ],
+    "dup_rows": 0,
+    "delay_median": 71.995,
+    "delay_p95": 1320.375,
+    "delay_max": 2884.28,
+    "queue_refusals": 0,
+    "buffer_max": 17,
+    "loss": 0.0
+   },
+   "plain_fifo|1800": {
+    "seeds": 10,
+    "raised": 1263,
+    "delivered": 1204,
+    "ratio_mean": 0.9530092410270932,
+    "ratio_ci": [
+     0.9058440637111905,
+     0.9833494083853797
+    ],
+    "ratio_min": 0.76,
+    "sos_raised": 103,
+    "sos_delivered": 98,
+    "sos_ci": [
+     0.8913594298230894,
+     0.9790891860398383
+    ],
+    "dup_rows": 0,
+    "delay_median": 610.7,
+    "delay_p95": 3329.3900000000003,
+    "delay_max": 5079.99,
+    "queue_refusals": 0,
+    "buffer_max": 24,
+    "loss": 0.0
+   },
+   "plain_fifo|7200": {
+    "seeds": 10,
+    "raised": 1280,
+    "delivered": 786,
+    "ratio_mean": 0.6177481533118243,
+    "ratio_ci": [
+     0.5201103313892431,
+     0.7196498132294402
+    ],
+    "ratio_min": 0.39669421487603307,
+    "sos_raised": 120,
+    "sos_delivered": 82,
+    "sos_ci": [
+     0.5955213176374913,
+     0.759771654501788
+    ],
+    "dup_rows": 0,
+    "delay_median": 1367.4699999999998,
+    "delay_p95": 3872.66,
+    "delay_max": 5383.6,
+    "queue_refusals": 0,
+    "buffer_max": 24,
+    "loss": 0.0
+   }
+  },
+  "tests": {
+   "no_store|30|ratio": {
+    "diff_mean": 0.035711837581666406,
+    "ci": [
+     0.025719835268003543,
+     0.04576505312868952
+    ],
+    "p": 0.001953125,
+    "rb": 1.0,
+    "seeds_pos": 10,
+    "holm": 0.0390625
+   },
+   "no_store|30|sos": {
+    "diff_mean": 0.5,
+    "ci": [
+     0.2,
+     0.8
+    ],
+    "p": 0.0625,
+    "rb": 1.0,
+    "seeds_pos": 5,
+    "lost_total": 5,
+    "design_lost_total": 0,
+    "holm": 0.625
+   },
+   "plain_fifo|30|ratio": {
+    "diff_mean": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "p": 1.0,
+    "rb": 0.0,
+    "seeds_pos": 0,
+    "holm": 1.0
+   },
+   "plain_fifo|30|sos": {
+    "diff_mean": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "p": 1.0,
+    "rb": 0.0,
+    "seeds_pos": 0,
+    "lost_total": 0,
+    "design_lost_total": 0,
+    "holm": 1.0
+   },
+   "no_store|120|ratio": {
+    "diff_mean": 0.14483837810651184,
+    "ci": [
+     0.11346829414395228,
+     0.1727064434699071
+    ],
+    "p": 0.001953125,
+    "rb": 1.0,
+    "seeds_pos": 10,
+    "holm": 0.0390625
+   },
+   "no_store|120|sos": {
+    "diff_mean": 1.9,
+    "ci": [
+     1.2,
+     2.6
+    ],
+    "p": 0.0078125,
+    "rb": 1.0,
+    "seeds_pos": 8,
+    "lost_total": 19,
+    "design_lost_total": 0,
+    "holm": 0.0859375
+   },
+   "plain_fifo|120|ratio": {
+    "diff_mean": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "p": 1.0,
+    "rb": 0.0,
+    "seeds_pos": 0,
+    "holm": 1.0
+   },
+   "plain_fifo|120|sos": {
+    "diff_mean": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "p": 1.0,
+    "rb": 0.0,
+    "seeds_pos": 0,
+    "lost_total": 0,
+    "design_lost_total": 0,
+    "holm": 1.0
+   },
+   "no_store|600|ratio": {
+    "diff_mean": 0.5511018167173505,
+    "ci": [
+     0.5005353166122657,
+     0.5973845772969008
+    ],
+    "p": 0.001953125,
+    "rb": 1.0,
+    "seeds_pos": 10,
+    "holm": 0.0390625
+   },
+   "no_store|600|sos": {
+    "diff_mean": 5.9,
+    "ci": [
+     4.6,
+     7.2
+    ],
+    "p": 0.001953125,
+    "rb": 1.0,
+    "seeds_pos": 10,
+    "lost_total": 59,
+    "design_lost_total": 0,
+    "holm": 0.0390625
+   },
+   "plain_fifo|600|ratio": {
+    "diff_mean": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "p": 1.0,
+    "rb": 0.0,
+    "seeds_pos": 0,
+    "holm": 1.0
+   },
+   "plain_fifo|600|sos": {
+    "diff_mean": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "p": 1.0,
+    "rb": 0.0,
+    "seeds_pos": 0,
+    "lost_total": 0,
+    "design_lost_total": 0,
+    "holm": 1.0
+   },
+   "no_store|1800|ratio": {
+    "diff_mean": 0.693712410685992,
+    "ci": [
+     0.6647904130136711,
+     0.7225848449017668
+    ],
+    "p": 0.001953125,
+    "rb": 1.0,
+    "seeds_pos": 10,
+    "holm": 0.0390625
+   },
+   "no_store|1800|sos": {
+    "diff_mean": 7.6,
+    "ci": [
+     5.8,
+     9.5
+    ],
+    "p": 0.001953125,
+    "rb": 1.0,
+    "seeds_pos": 10,
+    "lost_total": 76,
+    "design_lost_total": 0,
+    "holm": 0.0390625
+   },
+   "plain_fifo|1800|ratio": {
+    "diff_mean": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "p": 1.0,
+    "rb": 0.0,
+    "seeds_pos": 0,
+    "holm": 1.0
+   },
+   "plain_fifo|1800|sos": {
+    "diff_mean": 0.5,
+    "ci": [
+     0.1,
+     0.9
+    ],
+    "p": 0.125,
+    "rb": 1.0,
+    "seeds_pos": 4,
+    "lost_total": 5,
+    "design_lost_total": 0,
+    "holm": 1.0
+   },
+   "no_store|7200|ratio": {
+    "diff_mean": 0.5036269071777679,
+    "ci": [
+     0.43196309287155765,
+     0.579819819279745
+    ],
+    "p": 0.001953125,
+    "rb": 1.0,
+    "seeds_pos": 10,
+    "holm": 0.0390625
+   },
+   "no_store|7200|sos": {
+    "diff_mean": 10.4,
+    "ci": [
+     7.8,
+     12.9
+    ],
+    "p": 0.001953125,
+    "rb": 1.0,
+    "seeds_pos": 10,
+    "lost_total": 104,
+    "design_lost_total": 0,
+    "holm": 0.0390625
+   },
+   "plain_fifo|7200|ratio": {
+    "diff_mean": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "p": 1.0,
+    "rb": 0.0,
+    "seeds_pos": 0,
+    "holm": 1.0
+   },
+   "plain_fifo|7200|sos": {
+    "diff_mean": 3.8,
+    "ci": [
+     2.5,
+     5.0
+    ],
+    "p": 0.00390625,
+    "rb": 1.0,
+    "seeds_pos": 9,
+    "lost_total": 38,
+    "design_lost_total": 0,
+    "holm": 0.046875
+   }
+  },
+  "n_tests": 20,
+  "design_sos_total": [
+   573,
+   573
+  ],
+  "runs": 170,
+  "hours": 1020.0
+ },
+ "e5": {
+  "a": {
+   "ring|obstacle": {
+    "design": {
+     "n": 150,
+     "missed": 0,
+     "median": 583.55,
+     "p95": 653.4300000000001,
+     "max": 678.8
+    },
+    "no_hazard_first": {
+     "n": 150,
+     "missed": 0,
+     "median": 2948.6,
+     "p95": 4796.205,
+     "max": 5039.2
+    },
+    "diff_mean": 2274.0,
+    "ci": [
+     2008.6100000000001,
+     2516.68
+    ],
+    "p": 0.001953125,
+    "rb": 1.0,
+    "seeds_pos": 10,
+    "holm": 0.009765625
+   },
+   "ring|drop": {
+    "design": {
+     "n": 150,
+     "missed": 0,
+     "median": 865.1,
+     "p95": 921.885,
+     "max": 930.4
+    },
+    "no_hazard_first": {
+     "n": 150,
+     "missed": 0,
+     "median": 3133.15,
+     "p95": 5379.055,
+     "max": 5415.1
+    },
+    "diff_mean": 2206.21,
+    "ci": [
+     1975.6299999999999,
+     2428.58
+    ],
+    "p": 0.001953125,
+    "rb": 1.0,
+    "seeds_pos": 10,
+    "holm": 0.009765625
+   },
+   "ring|fire": {
+    "design": {
+     "n": 150,
+     "missed": 0,
+     "median": 422.04999999999995,
+     "p95": 496.82,
+     "max": 505.3
+    },
+    "no_hazard_first": {
+     "n": 150,
+     "missed": 0,
+     "median": 2979.95,
+     "p95": 4877.544999999998,
+     "max": 4995.1
+    },
+    "diff_mean": 2525.4999999999995,
+    "ci": [
+     2206.23,
+     2830.46
+    ],
+    "p": 0.001953125,
+    "rb": 1.0,
+    "seeds_pos": 10,
+    "holm": 0.009765625
+   },
+   "fault|obstacle": {
+    "design": {
+     "n": 150,
+     "missed": 0,
+     "median": 590.65,
+     "p95": 645.6550000000001,
+     "max": 654.2
+    },
+    "no_hazard_first": {
+     "n": 150,
+     "missed": 0,
+     "median": 1677.6,
+     "p95": 2690.2999999999997,
+     "max": 2757.2
+    },
+    "diff_mean": 1114.44,
+    "ci": [
+     981.24,
+     1264.65
+    ],
+    "p": 0.001953125,
+    "rb": 1.0,
+    "seeds_pos": 10,
+    "holm": 0.009765625
+   },
+   "fault|fire": {
+    "design": {
+     "n": 150,
+     "missed": 0,
+     "median": 627.2,
+     "p95": 675.0,
+     "max": 679.2
+    },
+    "no_hazard_first": {
+     "n": 150,
+     "missed": 0,
+     "median": 1855.0500000000002,
+     "p95": 2462.78,
+     "max": 2601.0
+    },
+    "diff_mean": 1095.1,
+    "ci": [
+     862.39,
+     1263.19
+    ],
+    "p": 0.001953125,
+    "rb": 1.0,
+    "seeds_pos": 10,
+    "holm": 0.009765625
+   }
+  },
+  "b": {
+   "online": {
+    "n": 150,
+    "heard": {
+     "median": 56.5,
+     "p95": 76.655,
+     "max": 77.8,
+     "missing": 0
+    },
+    "stored": {
+     "median": 243.45,
+     "p95": 503.6349999999997,
+     "max": 951.7,
+     "missing": 0
+    },
+    "sent": {
+     "median": 882.6,
+     "p95": 901.5550000000001,
+     "max": 1241.8,
+     "missing": 0
+    },
+    "help": {
+     "median": 1352.1,
+     "p95": 1723.7199999999996,
+     "max": 1993.9,
+     "missing": 0
+    }
+   },
+   "slow link": {
+    "n": 150,
+    "heard": {
+     "median": 55.6,
+     "p95": 76.255,
+     "max": 78.4,
+     "missing": 0
+    },
+    "stored": {
+     "median": 1072.3000000000002,
+     "p95": 3624.409999999992,
+     "max": 5830.5,
+     "missing": 0
+    },
+    "sent": {
+     "median": 1862.95,
+     "p95": 4961.024999999998,
+     "max": 7306.6,
+     "missing": 0
+    },
+    "help": {
+     "median": 2563.75,
+     "p95": 4918.984999999994,
+     "max": 6473.2,
+     "missing": 0
+    }
+   }
+  },
+  "a_design_max": 930.4,
+  "a_abl_max": 5415.1,
+  "a_design_median": 586.35,
+  "a_abl_median": 2234.85
+ },
+ "e6": {
+  "seeds": 5,
+  "days_each": 6.0,
+  "rows": [
+   {
+    "seed": 1,
+    "days": 6.0,
+    "millis_end": 259396999,
+    "raised": 3998,
+    "delivered": 3997,
+    "sos_r": 14,
+    "sos_d": 14,
+    "probes": 4003,
+    "missed": 0,
+    "worst_ms": 541.1,
+    "qf_signal": 0,
+    "qf_event": 0,
+    "posts": 146609,
+    "probe_ms": 208.8,
+    "buffer_max": 15
+   },
+   {
+    "seed": 2,
+    "days": 6.0,
+    "millis_end": 259396999,
+    "raised": 3929,
+    "delivered": 3928,
+    "sos_r": 10,
+    "sos_d": 10,
+    "probes": 3935,
+    "missed": 0,
+    "worst_ms": 541.3,
+    "qf_signal": 0,
+    "qf_event": 0,
+    "posts": 145458,
+    "probe_ms": 215.8,
+    "buffer_max": 20
+   },
+   {
+    "seed": 3,
+    "days": 6.0,
+    "millis_end": 259396999,
+    "raised": 4037,
+    "delivered": 4036,
+    "sos_r": 14,
+    "sos_d": 14,
+    "probes": 4039,
+    "missed": 0,
+    "worst_ms": 541.1,
+    "qf_signal": 0,
+    "qf_event": 0,
+    "posts": 149876,
+    "probe_ms": 110.8,
+    "buffer_max": 15
+   },
+   {
+    "seed": 4,
+    "days": 6.0,
+    "millis_end": 259396999,
+    "raised": 4089,
+    "delivered": 4088,
+    "sos_r": 10,
+    "sos_d": 10,
+    "probes": 4098,
+    "missed": 0,
+    "worst_ms": 541.1,
+    "qf_signal": 0,
+    "qf_event": 0,
+    "posts": 149584,
+    "probe_ms": 175.6,
+    "buffer_max": 13
+   },
+   {
+    "seed": 5,
+    "days": 6.0,
+    "millis_end": 259396999,
+    "raised": 4043,
+    "delivered": 4042,
+    "sos_r": 10,
+    "sos_d": 10,
+    "probes": 4039,
+    "missed": 0,
+    "worst_ms": 541.2,
+    "qf_signal": 0,
+    "qf_event": 0,
+    "posts": 152589,
+    "probe_ms": 169.6,
+    "buffer_max": 14
+   }
+  ],
+  "raised": 20096,
+  "delivered": 20091,
+  "sos": [
+   58,
+   58
+  ],
+  "probes": 20114,
+  "missed": 0,
+  "worst_ms": 541.3,
+  "queue_refusals": 0,
+  "counted_raised": 20091,
+  "posts": 744116,
+  "probe_ms": [
+   110.8,
+   215.8
+  ],
+  "buffer_max": 20,
+  "sim_days": 30.0
+ },
+ "e8": {
+  "design|clear": {
+   "n": 8876,
+   "mean": 13.519,
+   "median": 10.0,
+   "p95": 35.972,
+   "p99": 37.172,
+   "max": 37.172
+  },
+  "design|obstacle_150cm": {
+   "n": 10583,
+   "mean": 11.337,
+   "median": 10.0,
+   "p95": 20.1714,
+   "p99": 21.369400000000002,
+   "max": 21.418
+  },
+  "design|obstacle_30cm": {
+   "n": 11417,
+   "mean": 10.51,
+   "median": 10.0,
+   "p95": 13.1714,
+   "p99": 14.3714,
+   "max": 14.427
+  },
+  "design_adc200|clear": {
+   "n": 8399,
+   "mean": 14.283,
+   "median": 10.0,
+   "p95": 38.212,
+   "p99": 38.212,
+   "max": 38.212
+  },
+  "design_adc200|obstacle_150cm": {
+   "n": 10363,
+   "mean": 11.58,
+   "median": 10.0,
+   "p95": 22.412,
+   "p99": 23.609,
+   "max": 23.65
+  },
+  "design_adc200|obstacle_30cm": {
+   "n": 11184,
+   "mean": 10.729,
+   "median": 10.0,
+   "p95": 15.41,
+   "p99": 16.611,
+   "max": 16.651
+  },
+  "trace_n": 3000
+ },
+ "e7": {
+  "v30": {
+   "n": 13,
+   "passed": 11,
+   "failed": [
+    "S10",
+    "S11"
+   ],
+   "rows": [
+    {
+     "id": "S01",
+     "verdict": "PASS",
+     "detail": "wrong key 401; GET 405; malformed body 400; valid request 200"
+    },
+    {
+     "id": "S02",
+     "verdict": "PASS",
+     "detail": "state without session 401; wrong password 401; cross-site form 403; sign-in 200; state shows the stick online; 1 telemetry row"
+    },
+    {
+     "id": "S03",
+     "verdict": "PASS",
+     "detail": "same SOS sent 3 times: 1 row stored; acknowledged each time"
+    },
+    {
+     "id": "S04",
+     "verdict": "PASS",
+     "detail": "event sent 200 s late is dated 200 s before its arrival; note: Delivered 200 s late (no internet)"
+    },
+    {
+     "id": "S05",
+     "verdict": "PASS",
+     "detail": "unknown kind not stored, not acknowledged"
+    },
+    {
+     "id": "S06",
+     "verdict": "PASS",
+     "detail": "out-of-range value refused (400); 40 to 60 cm accepted; reply to the stick carries version 2 (was 1)"
+    },
+    {
+     "id": "S07",
+     "verdict": "PASS",
+     "detail": "radius 100 m; distances 90 105 112 120 105 101 95 m gave - - - zone_out - - zone_in"
+    },
+    {
+     "id": "S08",
+     "verdict": "PASS",
+     "detail": "600 positions on the boundary with 5 m noise: 0 zone events stored; a rule without margin would give 274"
+    },
+    {
+     "id": "S09",
+     "verdict": "PASS",
+     "detail": "'ring' offered until the stick reported it done, then cleared"
+    },
+    {
+     "id": "S10",
+     "verdict": "FAIL",
+     "detail": "answer to the SOS and 'ring' 0.3 s apart: the stick was offered ring"
+    },
+    {
+     "id": "S11",
+     "verdict": "FAIL",
+     "detail": "'ring' fetched, answer issued in the same second: not offered (same number 1798147822 as the command already done)"
+    },
+    {
+     "id": "S12",
+     "verdict": "PASS",
+     "detail": "no data for 21.5 s (limit set to 20 s): 1 offline event marked for the family; next data: 1 online event"
+    },
+    {
+     "id": "S13",
+     "verdict": "PASS",
+     "detail": "sign-in locked after 10 wrong passwords in 5 minutes (10 here plus 1 earlier); during the lock the right password gets 429; a session opened before stays valid (200)"
+    }
+   ]
+  },
+  "v31": {
+   "n": 13,
+   "passed": 13,
+   "failed": [],
+   "rows": [
+    {
+     "id": "S01",
+     "verdict": "PASS",
+     "detail": "wrong key 401; GET 405; malformed body 400; valid request 200"
+    },
+    {
+     "id": "S02",
+     "verdict": "PASS",
+     "detail": "state without session 401; wrong password 401; cross-site form 403; sign-in 200; state shows the stick online; 1 telemetry row"
+    },
+    {
+     "id": "S03",
+     "verdict": "PASS",
+     "detail": "same SOS sent 3 times: 1 row stored; acknowledged each time"
+    },
+    {
+     "id": "S04",
+     "verdict": "PASS",
+     "detail": "event sent 200 s late is dated 200 s before its arrival; note: Delivered 200 s late (no internet)"
+    },
+    {
+     "id": "S05",
+     "verdict": "PASS",
+     "detail": "unknown kind not stored, not acknowledged"
+    },
+    {
+     "id": "S06",
+     "verdict": "PASS",
+     "detail": "out-of-range value refused (400); 40 to 60 cm accepted; reply to the stick carries version 2 (was 1)"
+    },
+    {
+     "id": "S07",
+     "verdict": "PASS",
+     "detail": "radius 100 m; distances 90 105 112 120 105 101 95 m gave - - - zone_out - - zone_in"
+    },
+    {
+     "id": "S08",
+     "verdict": "PASS",
+     "detail": "600 positions on the boundary with 5 m noise: 0 zone events stored; a rule without margin would give 274"
+    },
+    {
+     "id": "S09",
+     "verdict": "PASS",
+     "detail": "'ring' offered until the stick reported it done, then cleared"
+    },
+    {
+     "id": "S10",
+     "verdict": "PASS",
+     "detail": "answer to the SOS and 'ring' 0.3 s apart: the stick was offered help_coming then ring"
+    },
+    {
+     "id": "S11",
+     "verdict": "PASS",
+     "detail": "'ring' fetched, answer issued in the same second: offered with a new number (1798147857 after 1798147856)"
+    },
+    {
+     "id": "S12",
+     "verdict": "PASS",
+     "detail": "no data for 21.5 s (limit set to 20 s): 1 offline event marked for the family; next data: 1 online event"
+    },
+    {
+     "id": "S13",
+     "verdict": "PASS",
+     "detail": "sign-in locked after 10 wrong passwords in 5 minutes (10 here plus 1 earlier); during the lock the right password gets 429; a session opened before stays valid (200)"
+    }
+   ]
+  },
+  "timing": {
+   "machine": "x86_64",
+   "cpus": 2,
+   "php": "8.3.6",
+   "sqlite": "3.55.0",
+   "rows_per_day": 28800,
+   "sizes": [
+    {
+     "days": 0,
+     "telemetry_rows": 0,
+     "db_mb": 0.032768,
+     "push": {
+      "n": 200,
+      "median": 1.268123500267393,
+      "p95": 1.649885999995604,
+      "max": 3.937666000183526
+     },
+     "push_with_event": {
+      "n": 100,
+      "median": 1.283949999788092,
+      "p95": 1.5394120000564726,
+      "max": 1.669147000029625
+     },
+     "state": {
+      "n": 100,
+      "median": 0.8071620000009716,
+      "p95": 0.8609760002400435,
+      "max": 1.2311010000303213
+     },
+     "history": {
+      "n": 10,
+      "median": 1.7362814999160037,
+      "p95": 1.788277000287053,
+      "max": 2.463165999870398
+     },
+     "history_bytes": 18756
+    },
+    {
+     "days": 1,
+     "telemetry_rows": 28800,
+     "db_mb": 2.37568,
+     "push": {
+      "n": 200,
+      "median": 1.2664585001402884,
+      "p95": 1.5544660000159638,
+      "max": 1.840921999701095
+     },
+     "push_with_event": {
+      "n": 100,
+      "median": 1.2512454998159228,
+      "p95": 1.4825550001660304,
+      "max": 1.5951899999890884
+     },
+     "state": {
+      "n": 100,
+      "median": 0.8961285000168573,
+      "p95": 0.9417500000381551,
+      "max": 1.316128000325989
+     },
+     "history": {
+      "n": 10,
+      "median": 12.865561000126036,
+      "p95": 13.930654999967373,
+      "max": 14.504351999676146
+     },
+     "history_bytes": 100844
+    },
+    {
+     "days": 7,
+     "telemetry_rows": 201600,
+     "db_mb": 16.93696,
+     "push": {
+      "n": 200,
+      "median": 1.2986580002234405,
+      "p95": 1.5557010001430172,
+      "max": 1.6585930002293026
+     },
+     "push_with_event": {
+      "n": 100,
+      "median": 1.2607589999333868,
+      "p95": 1.5773510003782576,
+      "max": 5.5359110001518275
+     },
+     "state": {
+      "n": 100,
+      "median": 0.9100085001136904,
+      "p95": 1.2446820001059677,
+      "max": 1.3111100001879095
+     },
+     "history": {
+      "n": 10,
+      "median": 13.73533299988594,
+      "p95": 13.909417999911966,
+      "max": 15.685510999901453
+     },
+     "history_bytes": 105161
+    },
+    {
+     "days": 30,
+     "telemetry_rows": 864000,
+     "db_mb": 72.716288,
+     "push": {
+      "n": 200,
+      "median": 1.2842050000472227,
+      "p95": 1.6104559999803314,
+      "max": 2.0302259999880334
+     },
+     "push_with_event": {
+      "n": 100,
+      "median": 1.2842859998727363,
+      "p95": 1.8727120000221475,
+      "max": 2.1962370001347153
+     },
+     "state": {
+      "n": 100,
+      "median": 1.0224409998045303,
+      "p95": 1.1326969997753622,
+      "max": 1.48444299975381
+     },
+     "history": {
+      "n": 10,
+      "median": 14.63790700017853,
+      "p95": 15.082354000242049,
+      "max": 16.489611999986664
+     },
+     "history_bytes": 109493
+    },
+    {
+     "days": 90,
+     "telemetry_rows": 2592000,
+     "db_mb": 218.619904,
+     "push": {
+      "n": 200,
+      "median": 1.2867824998465949,
+      "p95": 1.5806900000825408,
+      "max": 2.270014999794512
+     },
+     "push_with_event": {
+      "n": 100,
+      "median": 1.2517765001121006,
+      "p95": 1.4974509999774455,
+      "max": 2.0061960003658896
+     },
+     "state": {
+      "n": 100,
+      "median": 1.025958500122215,
+      "p95": 3.5824400001729373,
+      "max": 8.936742000059894
+     },
+     "history": {
+      "n": 10,
+      "median": 15.066840500139733,
+      "p95": 15.553759999875183,
+      "max": 26.5834349997931
+     },
+     "history_bytes": 91643
+    }
+   ]
+  }
+ },
+ "e9": {
+  "device": {
+   "posts_ok_after_boot": 3,
+   "obstacle_first_beep_ms": 136.6,
+   "sos_pulses": 4,
+   "sos_heard_ms": 58.6,
+   "sos_sent_code_ms": 876.4,
+   "help_pulses": 3,
+   "help_long_ms": 701.0,
+   "help_voice": true,
+   "two_commands_ring_beeps": 8,
+   "two_commands_answer_beeps": 1,
+   "limit_after_settings": 60,
+   "volume_set": 20,
+   "warns_at_50cm": true,
+   "posts_ok": 32,
+   "posts_failed": 0,
+   "buffer_left": 0,
+   "events_raised": 5
+  },
+  "server": {
+   "event_rows": 5,
+   "event_types": [
+    "boot",
+    "obstacle",
+    "sos",
+    "obstacle",
+    "us_lost"
+   ],
+   "unique_uids": 5,
+   "telemetry_rows": 32,
+   "sos_rows": 1,
+   "sos_answered": 1,
+   "sos_has_position": true,
+   "us_lost_rows": 1,
+   "latest_us_ok": false,
+   "latest_fw": "3.1",
+   "settings_version": 2,
+   "settings_obstacle_cm": 60
+  },
+  "checks": {
+   "boot event stored": true,
+   "obstacle warned on the stick and stored": true,
+   "SOS: heard code, stored once with position, delivery code": true,
+   "family answer reached the stick (code and voice) and is recorded": true,
+   "two commands 0.2 s apart both executed": true,
+   "new limit applied on the stick": true,
+   "front sensor failure reported": true,
+   "every successful exchange stored one telemetry row": true,
+   "every event raised is stored once": true
+  },
+  "passed": 9,
+  "n": 9
+ },
+ "derived": {
+  "cost": {
+   "rate": 125.4673,
+   "rate_date": "24 December 2026",
+   "lines": 30,
+   "estimate_lines": 12,
+   "estimate_bdt": 360.0,
+   "groups_bdt": {
+    "Electronics": 2919.0,
+    "Power": 390.0,
+    "Small parts": 85.02,
+    "Body and assembly": 281.0
+   },
+   "groups_usd": {
+    "Electronics": 23.26502602670178,
+    "Power": 3.1083796335778326,
+    "Small parts": 0.6776267601199675,
+    "Body and assembly": 2.239627377013772
+   },
+   "total_bdt": 3675.02,
+   "total_usd": 29.29065979741335,
+   "allowance": 0.1,
+   "with_allowance_bdt": 4042.5220000000004,
+   "with_allowance_usd": 32.21972577715469,
+   "items": [
+    {
+     "no": 1,
+     "part": "ESP32 development board, 38 pin",
+     "use": "Main controller, Wi-Fi",
+     "qty": 1,
+     "unit": "pc",
+     "unit_bdt": 550.0,
+     "total_bdt": 550.0,
+     "group": "Electronics",
+     "estimate": false
+    },
+    {
+     "no": 2,
+     "part": "HC-SR04 ultrasonic sensor",
+     "use": "Obstacle ahead",
+     "qty": 1,
+     "unit": "pc",
+     "unit_bdt": 99.0,
+     "total_bdt": 99.0,
+     "group": "Electronics",
+     "estimate": false
+    },
+    {
+     "no": 3,
+     "part": "VL53L0X time-of-flight sensor",
+     "use": "Hole or step",
+     "qty": 1,
+     "unit": "pc",
+     "unit_bdt": 440.0,
+     "total_bdt": 440.0,
+     "group": "Electronics",
+     "estimate": false
+    },
+    {
+     "no": 4,
+     "part": "Flame sensor module, 1 channel (HW-072 type)",
+     "use": "Fire",
+     "qty": 1,
+     "unit": "pc",
+     "unit_bdt": 70.0,
+     "total_bdt": 70.0,
+     "group": "Electronics",
+     "estimate": false
+    },
+    {
+     "no": 5,
+     "part": "Soil moisture sensor, board and probe (YL-69 type)",
+     "use": "Water on the ground",
+     "qty": 1,
+     "unit": "set",
+     "unit_bdt": 70.0,
+     "total_bdt": 70.0,
+     "group": "Electronics",
+     "estimate": false
+    },
+    {
+     "no": 6,
+     "part": "NEO-6M GPS module with ceramic antenna",
+     "use": "Live location",
+     "qty": 1,
+     "unit": "pc",
+     "unit_bdt": 550.0,
+     "total_bdt": 550.0,
+     "group": "Electronics",
+     "estimate": false
+    },
+    {
+     "no": 7,
+     "part": "DS3231 real-time clock module",
+     "use": "Keeps the time",
+     "qty": 1,
+     "unit": "pc",
+     "unit_bdt": 345.0,
+     "total_bdt": 345.0,
+     "group": "Electronics",
+     "estimate": false
+    },
+    {
+     "no": 8,
+     "part": "CR2032 coin cell",
+     "use": "Clock backup (check if the module includes it)",
+     "qty": 1,
+     "unit": "pc",
+     "unit_bdt": 40.0,
+     "total_bdt": 40.0,
+     "group": "Electronics",
+     "estimate": true
+    },
+    {
+     "no": 9,
+     "part": "DFPlayer Mini MP3 module",
+     "use": "Voice",
+     "qty": 1,
+     "unit": "pc",
+     "unit_bdt": 230.0,
+     "total_bdt": 230.0,
+     "group": "Electronics",
+     "estimate": false
+    },
+    {
+     "no": 10,
+     "part": "microSD card, 8-16 GB",
+     "use": "Stores the voice files",
+     "qty": 1,
+     "unit": "pc",
+     "unit_bdt": 300.0,
+     "total_bdt": 300.0,
+     "group": "Electronics",
+     "estimate": false
+    },
+    {
+     "no": 11,
+     "part": "Mini speaker, 8 ohm",
+     "use": "Voice",
+     "qty": 1,
+     "unit": "pc",
+     "unit_bdt": 60.0,
+     "total_bdt": 60.0,
+     "group": "Electronics",
+     "estimate": true
+    },
+    {
+     "no": 12,
+     "part": "Active buzzer, 5 V",
+     "use": "Warning sound",
+     "qty": 1,
+     "unit": "pc",
+     "unit_bdt": 20.0,
+     "total_bdt": 20.0,
+     "group": "Electronics",
+     "estimate": false
+    },
+    {
+     "no": 13,
+     "part": "Coin vibration motor, 3 V",
+     "use": "Warning by touch",
+     "qty": 1,
+     "unit": "pc",
+     "unit_bdt": 115.0,
+     "total_bdt": 115.0,
+     "group": "Electronics",
+     "estimate": false
+    },
+    {
+     "no": 14,
+     "part": "Push button, momentary",
+     "use": "SOS and time",
+     "qty": 2,
+     "unit": "pc",
+     "unit_bdt": 15.0,
+     "total_bdt": 30.0,
+     "group": "Electronics",
+     "estimate": false
+    },
+    {
+     "no": 15,
+     "part": "18650 Li-ion cell, 2600 mAh",
+     "use": "Battery",
+     "qty": 2,
+     "unit": "pc",
+     "unit_bdt": 120.0,
+     "total_bdt": 240.0,
+     "group": "Power",
+     "estimate": false
+    },
+    {
+     "no": 16,
+     "part": "18650 battery holder, 2 cell",
+     "use": "Holds the cells in series",
+     "qty": 1,
+     "unit": "pc",
+     "unit_bdt": 60.0,
+     "total_bdt": 60.0,
+     "group": "Power",
+     "estimate": true
+    },
+    {
+     "no": 17,
+     "part": "LM2596 buck converter",
+     "use": "7.4 V to 5 V",
+     "qty": 1,
+     "unit": "pc",
+     "unit_bdt": 75.0,
+     "total_bdt": 75.0,
+     "group": "Power",
+     "estimate": false
+    },
+    {
+     "no": 18,
+     "part": "Rocker switch",
+     "use": "Main power",
+     "qty": 1,
+     "unit": "pc",
+     "unit_bdt": 15.0,
+     "total_bdt": 15.0,
+     "group": "Power",
+     "estimate": true
+    },
+    {
+     "no": 19,
+     "part": "Resistor, 1 k ohm, 1/4 W",
+     "use": "R1, R3, R4",
+     "qty": 3,
+     "unit": "pc",
+     "unit_bdt": 1.0,
+     "total_bdt": 3.0,
+     "group": "Small parts",
+     "estimate": true
+    },
+    {
+     "no": 20,
+     "part": "Resistor, 2 k ohm, 1/4 W",
+     "use": "R2",
+     "qty": 1,
+     "unit": "pc",
+     "unit_bdt": 1.0,
+     "total_bdt": 1.0,
+     "group": "Small parts",
+     "estimate": true
+    },
+    {
+     "no": 21,
+     "part": "2N2222 NPN transistor",
+     "use": "Q1, drives the motor",
+     "qty": 1,
+     "unit": "pc",
+     "unit_bdt": 4.02,
+     "total_bdt": 4.02,
+     "group": "Small parts",
+     "estimate": false
+    },
+    {
+     "no": 22,
+     "part": "1N4007 diode",
+     "use": "D1, protects Q1",
+     "qty": 1,
+     "unit": "pc",
+     "unit_bdt": 2.0,
+     "total_bdt": 2.0,
+     "group": "Small parts",
+     "estimate": false
+    },
+    {
+     "no": 23,
+     "part": "Pin header strip",
+     "use": "ESP32 mounting",
+     "qty": 1,
+     "unit": "pc",
+     "unit_bdt": 15.0,
+     "total_bdt": 15.0,
+     "group": "Small parts",
+     "estimate": true
+    },
+    {
+     "no": 24,
+     "part": "Hook-up wire, 5 colours",
+     "use": "Connections",
+     "qty": 5,
+     "unit": "metre",
+     "unit_bdt": 12.0,
+     "total_bdt": 60.0,
+     "group": "Small parts",
+     "estimate": true
+    },
+    {
+     "no": 25,
+     "part": "PVC pipe, 3/4 inch, 10 ft",
+     "use": "Stick and handle",
+     "qty": 1,
+     "unit": "pc",
+     "unit_bdt": 150.0,
+     "total_bdt": 150.0,
+     "group": "Body and assembly",
+     "estimate": false
+    },
+    {
+     "no": 26,
+     "part": "PVC elbow, 3/4 inch",
+     "use": "Handle bend",
+     "qty": 1,
+     "unit": "pc",
+     "unit_bdt": 25.0,
+     "total_bdt": 25.0,
+     "group": "Body and assembly",
+     "estimate": false
+    },
+    {
+     "no": 27,
+     "part": "Hot glue stick",
+     "use": "Fixes the modules",
+     "qty": 3,
+     "unit": "pc",
+     "unit_bdt": 10.0,
+     "total_bdt": 30.0,
+     "group": "Body and assembly",
+     "estimate": true
+    },
+    {
+     "no": 28,
+     "part": "Black electrical tape",
+     "use": "Joints and cables",
+     "qty": 1,
+     "unit": "roll",
+     "unit_bdt": 30.0,
+     "total_bdt": 30.0,
+     "group": "Body and assembly",
+     "estimate": true
+    },
+    {
+     "no": 29,
+     "part": "Solder wire",
+     "use": "Soldering",
+     "qty": 10,
+     "unit": "gram",
+     "unit_bdt": 4.0,
+     "total_bdt": 40.0,
+     "group": "Body and assembly",
+     "estimate": true
+    },
+    {
+     "no": 30,
+     "part": "M3 screw",
+     "use": "Fixes the sensor boards",
+     "qty": 2,
+     "unit": "pc",
+     "unit_bdt": 3.0,
+     "total_bdt": 6.0,
+     "group": "Body and assembly",
+     "estimate": true
+    }
+   ],
+   "top": [
+    [
+     "ESP32 development board, 38 pin",
+     550.0,
+     0.14965904947456068
+    ],
+    [
+     "NEO-6M GPS module with ceramic antenna",
+     550.0,
+     0.14965904947456068
+    ],
+    [
+     "VL53L0X time-of-flight sensor",
+     440.0,
+     0.11972723957964855
+    ],
+    [
+     "DS3231 real-time clock module",
+     345.0,
+     0.0938770401249517
+    ],
+    [
+     "microSD card, 8-16 GB",
+     300.0,
+     0.08163220880430583
+    ],
+    [
+     "18650 Li-ion cell, 2600 mAh",
+     240.0,
+     0.06530576704344467
+    ]
+   ]
+  },
+  "geometry": {
+   "us_beam_deg": 15,
+   "us_spot_cm_at_40": 10.532199806991667,
+   "us_spot_cm_at_120": 31.596599420975,
+   "us_max_range_cm_by_timeout": 431.0344827586207,
+   "tof_fov_deg": 25,
+   "tof_spot_mm_at_150": 66.50839879288196,
+   "tof_spot_mm_at_200": 88.67786505717595,
+   "us_resolution_cm": 1.0,
+   "echo_us_per_cm": 58,
+   "walk": {
+    "0.54": {
+     "cm_per_100ms": 5.4
+    },
+    "0.82": {
+     "cm_per_100ms": 8.2
+    },
+    "0.89": {
+     "cm_per_100ms": 8.9
+    },
+    "1.4": {
+     "cm_per_100ms": 14.0
+    }
+   }
+  },
+  "timing": {
+   "safety_period_ms": 10,
+   "echo_timeout_ms": 25,
+   "tof_period_ms": 50,
+   "push_ms": 3000,
+   "backoff_max_ms": 15000,
+   "http_timeout_ms": 5000,
+   "gps_fresh_ms": 30000,
+   "debounce": {
+    "obstacle": [
+     2,
+     3
+    ],
+    "drop": [
+     3,
+     3
+    ],
+    "fire": [
+     3,
+     5
+    ],
+    "water": [
+     5,
+     5
+    ]
+   },
+   "hazard_first_ms": 1500,
+   "us_lost_after": 10,
+   "patterns_ms": {
+    "fire": [
+     100,
+     180
+    ],
+    "drop": [
+     600,
+     750
+    ],
+    "water": "2 x 120 per 1500",
+    "obstacle_gap": [
+     80,
+     600
+    ]
+   },
+   "buffer_events": 24,
+   "queues": {
+    "signal": 8,
+    "event": 16,
+    "voice": 2
+   },
+   "cmd_expiry_s": 120,
+   "offline_s": [
+    30,
+    180
+   ],
+   "keep_days": 90,
+   "posts_per_day": 28800,
+   "millis_rollover_days": 49.71026962962963
+  },
+  "power": {
+   "low_ma": {
+    "ESP32 (modem sleep, upper value at 240 MHz)": 68,
+    "HC-SR04 (working)": 15,
+    "VL53L0X (ranging, average)": 19,
+    "NEO-6M (tracking)": 39,
+    "DFPlayer Mini (standby)": 20,
+    "DS3231 (active)": 0.3
+   },
+   "high_ma": {
+    "ESP32 (receiver on)": 100,
+    "HC-SR04 (working)": 15,
+    "VL53L0X (ranging, average)": 19,
+    "NEO-6M (acquisition)": 47,
+    "DFPlayer Mini (standby)": 20,
+    "DS3231 (active)": 0.3
+   },
+   "sum_low_ma": 161.3,
+   "sum_high_ma": 201.3,
+   "pack_wh": 19.240000000000002,
+   "pack": "2 x 18650, 2600 mAh label, 3.7 V nominal",
+   "converter_eff": 0.8,
+   "hours_low_draw": 19.08493490390577,
+   "hours_high_draw": 15.292598112270246,
+   "hours_low_draw_eff70": 16.699318040917547,
+   "hours_high_draw_eff70": 13.381023348236464,
+   "wifi_tx_peak_ma": 240,
+   "p_low_w": 0.8065,
+   "p_high_w": 1.0065
+  }
+ }
+}

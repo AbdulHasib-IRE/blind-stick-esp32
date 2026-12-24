@@ -1,0 +1,503 @@
+{
+ "cost": {
+  "rate": 125.4673,
+  "rate_date": "24 December 2026",
+  "lines": 30,
+  "estimate_lines": 12,
+  "estimate_bdt": 360.0,
+  "groups_bdt": {
+   "Electronics": 2919.0,
+   "Power": 390.0,
+   "Small parts": 85.02,
+   "Body and assembly": 281.0
+  },
+  "groups_usd": {
+   "Electronics": 23.26502602670178,
+   "Power": 3.1083796335778326,
+   "Small parts": 0.6776267601199675,
+   "Body and assembly": 2.239627377013772
+  },
+  "total_bdt": 3675.02,
+  "total_usd": 29.29065979741335,
+  "allowance": 0.1,
+  "with_allowance_bdt": 4042.5220000000004,
+  "with_allowance_usd": 32.21972577715469,
+  "items": [
+   {
+    "no": 1,
+    "part": "ESP32 development board, 38 pin",
+    "use": "Main controller, Wi-Fi",
+    "qty": 1,
+    "unit": "pc",
+    "unit_bdt": 550.0,
+    "total_bdt": 550.0,
+    "group": "Electronics",
+    "estimate": false
+   },
+   {
+    "no": 2,
+    "part": "HC-SR04 ultrasonic sensor",
+    "use": "Obstacle ahead",
+    "qty": 1,
+    "unit": "pc",
+    "unit_bdt": 99.0,
+    "total_bdt": 99.0,
+    "group": "Electronics",
+    "estimate": false
+   },
+   {
+    "no": 3,
+    "part": "VL53L0X time-of-flight sensor",
+    "use": "Hole or step",
+    "qty": 1,
+    "unit": "pc",
+    "unit_bdt": 440.0,
+    "total_bdt": 440.0,
+    "group": "Electronics",
+    "estimate": false
+   },
+   {
+    "no": 4,
+    "part": "Flame sensor module, 1 channel (HW-072 type)",
+    "use": "Fire",
+    "qty": 1,
+    "unit": "pc",
+    "unit_bdt": 70.0,
+    "total_bdt": 70.0,
+    "group": "Electronics",
+    "estimate": false
+   },
+   {
+    "no": 5,
+    "part": "Soil moisture sensor, board and probe (YL-69 type)",
+    "use": "Water on the ground",
+    "qty": 1,
+    "unit": "set",
+    "unit_bdt": 70.0,
+    "total_bdt": 70.0,
+    "group": "Electronics",
+    "estimate": false
+   },
+   {
+    "no": 6,
+    "part": "NEO-6M GPS module with ceramic antenna",
+    "use": "Live location",
+    "qty": 1,
+    "unit": "pc",
+    "unit_bdt": 550.0,
+    "total_bdt": 550.0,
+    "group": "Electronics",
+    "estimate": false
+   },
+   {
+    "no": 7,
+    "part": "DS3231 real-time clock module",
+    "use": "Keeps the time",
+    "qty": 1,
+    "unit": "pc",
+    "unit_bdt": 345.0,
+    "total_bdt": 345.0,
+    "group": "Electronics",
+    "estimate": false
+   },
+   {
+    "no": 8,
+    "part": "CR2032 coin cell",
+    "use": "Clock backup (check if the module includes it)",
+    "qty": 1,
+    "unit": "pc",
+    "unit_bdt": 40.0,
+    "total_bdt": 40.0,
+    "group": "Electronics",
+    "estimate": true
+   },
+   {
+    "no": 9,
+    "part": "DFPlayer Mini MP3 module",
+    "use": "Voice",
+    "qty": 1,
+    "unit": "pc",
+    "unit_bdt": 230.0,
+    "total_bdt": 230.0,
+    "group": "Electronics",
+    "estimate": false
+   },
+   {
+    "no": 10,
+    "part": "microSD card, 8-16 GB",
+    "use": "Stores the voice files",
+    "qty": 1,
+    "unit": "pc",
+    "unit_bdt": 300.0,
+    "total_bdt": 300.0,
+    "group": "Electronics",
+    "estimate": false
+   },
+   {
+    "no": 11,
+    "part": "Mini speaker, 8 ohm",
+    "use": "Voice",
+    "qty": 1,
+    "unit": "pc",
+    "unit_bdt": 60.0,
+    "total_bdt": 60.0,
+    "group": "Electronics",
+    "estimate": true
+   },
+   {
+    "no": 12,
+    "part": "Active buzzer, 5 V",
+    "use": "Warning sound",
+    "qty": 1,
+    "unit": "pc",
+    "unit_bdt": 20.0,
+    "total_bdt": 20.0,
+    "group": "Electronics",
+    "estimate": false
+   },
+   {
+    "no": 13,
+    "part": "Coin vibration motor, 3 V",
+    "use": "Warning by touch",
+    "qty": 1,
+    "unit": "pc",
+    "unit_bdt": 115.0,
+    "total_bdt": 115.0,
+    "group": "Electronics",
+    "estimate": false
+   },
+   {
+    "no": 14,
+    "part": "Push button, momentary",
+    "use": "SOS and time",
+    "qty": 2,
+    "unit": "pc",
+    "unit_bdt": 15.0,
+    "total_bdt": 30.0,
+    "group": "Electronics",
+    "estimate": false
+   },
+   {
+    "no": 15,
+    "part": "18650 Li-ion cell, 2600 mAh",
+    "use": "Battery",
+    "qty": 2,
+    "unit": "pc",
+    "unit_bdt": 120.0,
+    "total_bdt": 240.0,
+    "group": "Power",
+    "estimate": false
+   },
+   {
+    "no": 16,
+    "part": "18650 battery holder, 2 cell",
+    "use": "Holds the cells in series",
+    "qty": 1,
+    "unit": "pc",
+    "unit_bdt": 60.0,
+    "total_bdt": 60.0,
+    "group": "Power",
+    "estimate": true
+   },
+   {
+    "no": 17,
+    "part": "LM2596 buck converter",
+    "use": "7.4 V to 5 V",
+    "qty": 1,
+    "unit": "pc",
+    "unit_bdt": 75.0,
+    "total_bdt": 75.0,
+    "group": "Power",
+    "estimate": false
+   },
+   {
+    "no": 18,
+    "part": "Rocker switch",
+    "use": "Main power",
+    "qty": 1,
+    "unit": "pc",
+    "unit_bdt": 15.0,
+    "total_bdt": 15.0,
+    "group": "Power",
+    "estimate": true
+   },
+   {
+    "no": 19,
+    "part": "Resistor, 1 k ohm, 1/4 W",
+    "use": "R1, R3, R4",
+    "qty": 3,
+    "unit": "pc",
+    "unit_bdt": 1.0,
+    "total_bdt": 3.0,
+    "group": "Small parts",
+    "estimate": true
+   },
+   {
+    "no": 20,
+    "part": "Resistor, 2 k ohm, 1/4 W",
+    "use": "R2",
+    "qty": 1,
+    "unit": "pc",
+    "unit_bdt": 1.0,
+    "total_bdt": 1.0,
+    "group": "Small parts",
+    "estimate": true
+   },
+   {
+    "no": 21,
+    "part": "2N2222 NPN transistor",
+    "use": "Q1, drives the motor",
+    "qty": 1,
+    "unit": "pc",
+    "unit_bdt": 4.02,
+    "total_bdt": 4.02,
+    "group": "Small parts",
+    "estimate": false
+   },
+   {
+    "no": 22,
+    "part": "1N4007 diode",
+    "use": "D1, protects Q1",
+    "qty": 1,
+    "unit": "pc",
+    "unit_bdt": 2.0,
+    "total_bdt": 2.0,
+    "group": "Small parts",
+    "estimate": false
+   },
+   {
+    "no": 23,
+    "part": "Pin header strip",
+    "use": "ESP32 mounting",
+    "qty": 1,
+    "unit": "pc",
+    "unit_bdt": 15.0,
+    "total_bdt": 15.0,
+    "group": "Small parts",
+    "estimate": true
+   },
+   {
+    "no": 24,
+    "part": "Hook-up wire, 5 colours",
+    "use": "Connections",
+    "qty": 5,
+    "unit": "metre",
+    "unit_bdt": 12.0,
+    "total_bdt": 60.0,
+    "group": "Small parts",
+    "estimate": true
+   },
+   {
+    "no": 25,
+    "part": "PVC pipe, 3/4 inch, 10 ft",
+    "use": "Stick and handle",
+    "qty": 1,
+    "unit": "pc",
+    "unit_bdt": 150.0,
+    "total_bdt": 150.0,
+    "group": "Body and assembly",
+    "estimate": false
+   },
+   {
+    "no": 26,
+    "part": "PVC elbow, 3/4 inch",
+    "use": "Handle bend",
+    "qty": 1,
+    "unit": "pc",
+    "unit_bdt": 25.0,
+    "total_bdt": 25.0,
+    "group": "Body and assembly",
+    "estimate": false
+   },
+   {
+    "no": 27,
+    "part": "Hot glue stick",
+    "use": "Fixes the modules",
+    "qty": 3,
+    "unit": "pc",
+    "unit_bdt": 10.0,
+    "total_bdt": 30.0,
+    "group": "Body and assembly",
+    "estimate": true
+   },
+   {
+    "no": 28,
+    "part": "Black electrical tape",
+    "use": "Joints and cables",
+    "qty": 1,
+    "unit": "roll",
+    "unit_bdt": 30.0,
+    "total_bdt": 30.0,
+    "group": "Body and assembly",
+    "estimate": true
+   },
+   {
+    "no": 29,
+    "part": "Solder wire",
+    "use": "Soldering",
+    "qty": 10,
+    "unit": "gram",
+    "unit_bdt": 4.0,
+    "total_bdt": 40.0,
+    "group": "Body and assembly",
+    "estimate": true
+   },
+   {
+    "no": 30,
+    "part": "M3 screw",
+    "use": "Fixes the sensor boards",
+    "qty": 2,
+    "unit": "pc",
+    "unit_bdt": 3.0,
+    "total_bdt": 6.0,
+    "group": "Body and assembly",
+    "estimate": true
+   }
+  ],
+  "top": [
+   [
+    "ESP32 development board, 38 pin",
+    550.0,
+    0.14965904947456068
+   ],
+   [
+    "NEO-6M GPS module with ceramic antenna",
+    550.0,
+    0.14965904947456068
+   ],
+   [
+    "VL53L0X time-of-flight sensor",
+    440.0,
+    0.11972723957964855
+   ],
+   [
+    "DS3231 real-time clock module",
+    345.0,
+    0.0938770401249517
+   ],
+   [
+    "microSD card, 8-16 GB",
+    300.0,
+    0.08163220880430583
+   ],
+   [
+    "18650 Li-ion cell, 2600 mAh",
+    240.0,
+    0.06530576704344467
+   ]
+  ]
+ },
+ "geometry": {
+  "us_beam_deg": 15,
+  "us_spot_cm_at_40": 10.532199806991667,
+  "us_spot_cm_at_120": 31.596599420975,
+  "us_max_range_cm_by_timeout": 431.0344827586207,
+  "tof_fov_deg": 25,
+  "tof_spot_mm_at_150": 66.50839879288196,
+  "tof_spot_mm_at_200": 88.67786505717595,
+  "us_resolution_cm": 1.0,
+  "echo_us_per_cm": 58,
+  "walk": {
+   "0.54": {
+    "cm_per_100ms": 5.4
+   },
+   "0.82": {
+    "cm_per_100ms": 8.2
+   },
+   "0.89": {
+    "cm_per_100ms": 8.9
+   },
+   "1.4": {
+    "cm_per_100ms": 14.0
+   }
+  }
+ },
+ "timing": {
+  "safety_period_ms": 10,
+  "echo_timeout_ms": 25,
+  "tof_period_ms": 50,
+  "push_ms": 3000,
+  "backoff_max_ms": 15000,
+  "http_timeout_ms": 5000,
+  "gps_fresh_ms": 30000,
+  "debounce": {
+   "obstacle": [
+    2,
+    3
+   ],
+   "drop": [
+    3,
+    3
+   ],
+   "fire": [
+    3,
+    5
+   ],
+   "water": [
+    5,
+    5
+   ]
+  },
+  "hazard_first_ms": 1500,
+  "us_lost_after": 10,
+  "patterns_ms": {
+   "fire": [
+    100,
+    180
+   ],
+   "drop": [
+    600,
+    750
+   ],
+   "water": "2 x 120 per 1500",
+   "obstacle_gap": [
+    80,
+    600
+   ]
+  },
+  "buffer_events": 24,
+  "queues": {
+   "signal": 8,
+   "event": 16,
+   "voice": 2
+  },
+  "cmd_expiry_s": 120,
+  "offline_s": [
+   30,
+   180
+  ],
+  "keep_days": 90,
+  "posts_per_day": 28800,
+  "millis_rollover_days": 49.71026962962963
+ },
+ "power": {
+  "low_ma": {
+   "ESP32 (modem sleep, upper value at 240 MHz)": 68,
+   "HC-SR04 (working)": 15,
+   "VL53L0X (ranging, average)": 19,
+   "NEO-6M (tracking)": 39,
+   "DFPlayer Mini (standby)": 20,
+   "DS3231 (active)": 0.3
+  },
+  "high_ma": {
+   "ESP32 (receiver on)": 100,
+   "HC-SR04 (working)": 15,
+   "VL53L0X (ranging, average)": 19,
+   "NEO-6M (acquisition)": 47,
+   "DFPlayer Mini (standby)": 20,
+   "DS3231 (active)": 0.3
+  },
+  "sum_low_ma": 161.3,
+  "sum_high_ma": 201.3,
+  "pack_wh": 19.240000000000002,
+  "pack": "2 x 18650, 2600 mAh label, 3.7 V nominal",
+  "converter_eff": 0.8,
+  "hours_low_draw": 19.08493490390577,
+  "hours_high_draw": 15.292598112270246,
+  "hours_low_draw_eff70": 16.699318040917547,
+  "hours_high_draw_eff70": 13.381023348236464,
+  "wifi_tx_peak_ma": 240,
+  "p_low_w": 0.8065,
+  "p_high_w": 1.0065
+ }
+}

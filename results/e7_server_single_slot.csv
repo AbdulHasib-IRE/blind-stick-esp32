@@ -1,0 +1,13 @@
+SRV,single_slot,S01,PASS,wrong key 401; GET 405; malformed body 400; valid request 200
+SRV,single_slot,S02,PASS,state without session 401; wrong password 401; cross-site form 403; sign-in 200; state shows the stick online; 1 telemetry row
+SRV,single_slot,S03,PASS,same SOS sent 3 times: 1 row stored; acknowledged each time
+SRV,single_slot,S04,PASS,event sent 200 s late is dated 200 s before its arrival; note: Delivered 200 s late (no internet)
+SRV,single_slot,S05,PASS,unknown kind not stored, not acknowledged
+SRV,single_slot,S06,PASS,out-of-range value refused (400); 40 to 60 cm accepted; reply to the stick carries version 2 (was 1)
+SRV,single_slot,S07,PASS,radius 100 m; distances 90 105 112 120 105 101 95 m gave - - - zone_out - - zone_in
+SRV,single_slot,S08,PASS,600 positions on the boundary with 5 m noise: 0 zone events stored; a rule without margin would give 274
+SRV,single_slot,S09,PASS,'ring' offered until the stick reported it done, then cleared
+SRV,single_slot,S10,FAIL,answer to the SOS and 'ring' 0.3 s apart: the stick was offered ring
+SRV,single_slot,S11,FAIL,'ring' fetched, answer issued in the same second: not offered (same number 1798147822 as the command already done)
+SRV,single_slot,S12,PASS,no data for 21.5 s (limit set to 20 s): 1 offline event marked for the family; next data: 1 online event
+SRV,single_slot,S13,PASS,sign-in locked after 10 wrong passwords in 5 minutes (10 here plus 1 earlier); during the lock the right password gets 429; a session opened before stays valid (200)

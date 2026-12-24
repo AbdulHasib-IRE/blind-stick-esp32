@@ -1,0 +1,5 @@
+bench/out/
+bench/ext/
+web_dashboard/data/*.sqlite*
+web_dashboard/data/alerts.lock
+__pycache__/

@@ -1,0 +1,40 @@
+CHECK,C01,PASS,ready beep at 590 ms for 108 ms; boot event stored 6.1 s after power-on
+CHECK,C02,PASS,fault code 3 x 630 ms; event tof_lost stored; sensor accepted again 8.6 s after it returned
+CHECK,C03,PASS,first beep 190 ms after the obstacle appeared; event stored with position 0.00 s later
+CHECK,C04,PASS,period 643 ms at 35 cm (rule 635) and 322 ms at 10 cm (rule 310); on time 105 ms
+CHECK,C05,PASS,output silent 0 ms after the path cleared and stayed silent
+CHECK,C06,PASS,first pulse after 119 ms; pulses 598 ms every 757 ms; drop event stored
+CHECK,C07,PASS,first pulse after 119 ms; pulses 598 ms every 757 ms; drop event stored; no ground value sent
+CHECK,C08,PASS,first beep after 323 ms; 108 ms on every 180 ms; fire event stored
+CHECK,C09,PASS,first beep after 540 ms; two 129 ms beeps 247 ms apart every 1504 ms
+CHECK,C10,PASS,reported hazard sequence 2 3 4 3 2 1 0 (2 obstacle, 3 drop, 4 fire, 1 water, 0 none)
+CHECK,C11,PASS,62 buzzer edges and 62 motor edges, identical in time
+CHECK,C12,PASS,heard code 50 ms after the press; stored on the server after 0.41 s; delivery code (3 short beeps) at 0.88 s
+CHECK,C13,PASS,held in memory for 120 s without Wi-Fi; stored 7.9 s after the link returned; server time of the press off by 3.1 s; delivery code then sounded
+CHECK,C14,PASS,answer code (2 short, 1 long) 1.39 s after the family pressed the button; voice track 81 played
+CHECK,C15,PASS,8 beeps of 433 ms every 649 ms, starting 0.22 s after the request
+CHECK,C16,PASS,no repeat in the next 30 s; the stick reported command 1798146010 as done and the server cleared it
+CHECK,C17a,PASS,limit 40 to 60 cm applied 0.6 s after saving; an object at 50 cm then warned; volume set to 20; stored in flash
+CHECK,C17b,PASS,after a restart without any network the limit is 60 cm and an object at 50 cm warns
+CHECK,C18,PASS,tracks 1 4 14 75 for local time 03:00 (expected 1 4 14 75); spacing 716, 814 ms
+CHECK,C19,PASS,without the player the time button gives 2 beeps of 324 ms; the server sees voice_ok false
+CHECK,C20,PASS,a 20 ms contact gave 0 events, a 60 ms press gave 1
+CHECK,C21,PASS,30 obstacle episodes in 60 s gave 6 stored events (at most one per 10 s per kind)
+CHECK,C22,PASS,45 events raised without Wi-Fi; buffer held 24, the SOS among them; after reconnection the SOS and 23 other events were stored; queue refusals 0
+CHECK,C23,PASS,fault code 66 ms after the bus failed; event stored; sensor back in service 5.5 s after the bus recovered
+CHECK,C24,PASS,no fix: event and telemetry carry no position; with a fix the age is under 2 s; 40 s after the module went silent the age sent is 37 s
+CHECK,C25,PASS,server refused 10 posts; the boot event stayed in the buffer; retry interval settled at 15.0 s
+CHECK,C26a,PASS,81 files on the card: spoken warnings played as tracks 77 78 79 80 
+CHECK,C26b,PASS,76 files on the card: no spoken warning, beeps unchanged
+CHECK,C27,PASS,reply lost after the server had stored the SOS; the stick sent it again; the server holds 1 SOS row; one delivery code
+CHECK,C28,PASS,32-bit millisecond counter wrapped during an obstacle warning: longest beep period 463 ms (rule 440); an SOS after the wrap was stored with a time error of 0.3 s
+CHECK,C29,PASS,no clock module and no network: 'time unknown' code; after the network time arrived the time was spoken (4 tracks)
+CHECK,C30,PASS,clock module had lost power: flagged at start, set from network time, reported as valid
+CHECK,C31,PASS,fire started 300 ms into the 'find the stick' code: fire rhythm audible after 236 ms
+CHECK,C32,PASS,network time blocked, clock module valid: 14 posts attempted; SOS stored
+CHECK,C33a,INFO,dry reference 3897 learned at a dry start
+CHECK,C33,PASS,switched on with the tip in water: water reported yes while wet, no after drying, yes when wet again
+CHECK,C34,FAIL,family answered the SOS and asked the stick to beep 1 s later: answer code never sounded, find-the-stick code sounded
+CHECK,C35,PASS,ultrasonic module disconnected: fault code sounded; server received the event
+CHECK,C36a,INFO,SOS pressed without Wi-Fi at 1798146014 then power removed
+CHECK,C36,PASS,restart 90 s later with Wi-Fi: SOS stored (server time of the press off by 3.1 s)

@@ -1,0 +1,13 @@
+SRV,design,S01,PASS,wrong key 401; GET 405; malformed body 400; valid request 200
+SRV,design,S02,PASS,state without session 401; wrong password 401; cross-site form 403; sign-in 200; state shows the stick online; 1 telemetry row
+SRV,design,S03,PASS,same SOS sent 3 times: 1 row stored; acknowledged each time
+SRV,design,S04,PASS,event sent 200 s late is dated 200 s before its arrival; note: Delivered 200 s late (no internet)
+SRV,design,S05,PASS,unknown kind not stored, not acknowledged
+SRV,design,S06,PASS,out-of-range value refused (400); 40 to 60 cm accepted; reply to the stick carries version 2 (was 1)
+SRV,design,S07,PASS,radius 100 m; distances 90 105 112 120 105 101 95 m gave - - - zone_out - - zone_in
+SRV,design,S08,PASS,600 positions on the boundary with 5 m noise: 0 zone events stored; a rule without margin would give 274
+SRV,design,S09,PASS,'ring' offered until the stick reported it done, then cleared
+SRV,design,S10,PASS,answer to the SOS and 'ring' 0.3 s apart: the stick was offered help_coming then ring
+SRV,design,S11,PASS,'ring' fetched, answer issued in the same second: offered with a new number (1798147857 after 1798147856)
+SRV,design,S12,PASS,no data for 21.5 s (limit set to 20 s): 1 offline event marked for the family; next data: 1 online event
+SRV,design,S13,PASS,sign-in locked after 10 wrong passwords in 5 minutes (10 here plus 1 earlier); during the lock the right password gets 429; a session opened before stays valid (200)
